@@ -1328,6 +1328,75 @@ header.hero.hero2 h1 em{background:none!important;-webkit-background-clip:border
 @media(max-width:760px){.jown{grid-template-columns:1fr}}
 .jown div{border-radius:16px;background:rgba(255,255,255,.86);border:1px solid var(--line);padding:14px 16px;color:#0E3727;color-scheme:light}
 .jown b{display:block;margin-bottom:4px}.jown span{font-size:14px;color:#3E4944;line-height:1.5}
+/* ===== How we build v3 ===== */
+#bnav{z-index:24}
+#v-build .band.chap{padding-top:72px;padding-bottom:20px}
+.chg{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.8fr);gap:40px;align-items:center}
+@media(max-width:860px){.chg{grid-template-columns:1fr;gap:12px}.chill{max-width:170px;justify-self:start;order:-1}}
+.chn{display:block;font-size:13px;font-weight:700;letter-spacing:.12em;color:var(--brand-ink,#0E7F34);margin-bottom:6px}
+.chill{width:100%;max-width:320px;justify-self:end;height:auto}
+#v-build .band.tight{padding-top:20px;padding-bottom:40px}
+.routine{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;position:relative}
+.routine::before{content:"";position:absolute;left:28px;right:28px;top:28px;height:2px;background:repeating-linear-gradient(90deg,#0E7F34 0 8px,transparent 8px 14px);opacity:.5}
+@media(max-width:900px){.routine{grid-template-columns:1fr;gap:28px}.routine::before{display:none}}
+.rstep{padding:0 18px 0 0;display:flex;flex-direction:column;gap:14px;position:relative}
+.rsh{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.rn{flex:none;width:56px;height:56px;border-radius:50%;background:#0E3727;color:#fff;display:grid;place-items:center;font-size:24px;font-weight:700;box-shadow:0 0 0 6px var(--bg)}
+.rsh h3{margin:0 0 4px;font-size:20px}.rsh p{margin:0;color:var(--tx2);font-size:14.5px;line-height:1.45}
+.rchk{display:flex;flex-direction:column;gap:2px;border-top:1px solid var(--line);padding-top:8px}
+.rchk label{display:flex;gap:10px;align-items:flex-start;padding:8px 4px;border-radius:10px;cursor:pointer}
+.rchk label:hover{background:var(--bg2)}
+.rchk input{margin-top:3px;accent-color:#0E7F34;width:18px;height:18px;flex:none}
+.rchk b{display:block;font-size:15px}.rchk small{display:block;color:var(--tx2);font-size:13.5px;line-height:1.4}
+.rchk input:checked+span b{text-decoration:line-through;color:var(--tx3)}
+.five{display:flex;flex-wrap:wrap;gap:6px}.five span{font-size:12.5px;font-weight:600;padding:5px 10px;border-radius:999px;background:#E2FFE6;color:#076715}
+.five span::before{counter-increment:fv;content:counter(fv)" · "}.five{counter-reset:fv}
+.rstep .go{font-size:14px;font-weight:600;color:#0E7F34}
+.tphotos{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.tphotos figure{margin:0}.tphotos img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px;display:block}.tphotos figcaption{font-size:12px;color:var(--tx2);margin-top:4px}
+.aicard{border-radius:22px;background:var(--bg2);padding:26px;display:flex;flex-direction:column;gap:10px}
+.aicard h3{margin:0;font-size:21px}.aicard p{margin:0;color:var(--tx2);font-size:14.5px}
+.aicard pre{max-height:180px;overflow:auto;font-size:12.5px;margin:4px 0}
+.aicard .btn,.aicard .k{align-self:flex-start}
+.aicard .btn{font:inherit;font-size:14.5px;font-weight:600;background:#0E3727;color:#fff;border:0;border-radius:6px;padding:10px 16px;cursor:pointer}
+.chn,.rstep .go{color:light-dark(#0E7F34,#7BD89A)!important}
+.kflow{display:grid;grid-template-columns:1fr;gap:0;counter-reset:none}
+.kflow>div{display:grid;grid-template-columns:34px 1fr;column-gap:12px;padding:10px 0;position:relative}
+.kflow>div:not(:last-child)::after{content:"";position:absolute;left:16px;top:44px;bottom:-6px;width:2px;background:var(--line)}
+.kflow span{grid-row:span 2;width:34px;height:34px;border-radius:50%;background:#fff;border:2px solid #0E7F34;color:#0E7F34;display:grid;place-items:center;font-weight:700;font-size:14px}
+.kflow b{font-size:15.5px}.kflow small{color:var(--tx2);font-size:13.5px}
+.kflow>div:last-child span{background:#0E7F34;color:#fff}
+.jsel{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:6px}
+.jsel>span{font-size:13px;font-weight:700;color:var(--tx2);margin-right:4px}
+.jsel button{font:inherit;font-size:14px;font-weight:600;border-radius:999px;border:1.5px solid var(--jc,#0E3727);color:var(--tx);background:transparent;padding:7px 14px;cursor:pointer;display:inline-flex;gap:8px;align-items:center}
+.jsel button:not(.clr)::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--jc)}
+.jsel button.on{background:var(--jc);color:#fff}.jsel button.on::before{background:#fff}
+.jsel .clr{border-color:var(--line);color:var(--tx2)}
+.otm .why{font-style:normal;font-size:12.5px;color:#55605A;line-height:1.4;border-top:1px dashed #E4DFD6;padding-top:6px}
+.otm{position:relative;transition:opacity .25s,transform .25s,box-shadow .25s}
+.org.jon .otm:not([data-n]){opacity:.3}
+.org.jon .otm[data-n]{box-shadow:0 0 0 2px var(--jc),0 10px 24px -12px rgba(14,55,39,.4);transform:translateY(-2px)}
+.otm[data-n]::after{content:attr(data-n);position:absolute;top:-10px;right:-8px;width:28px;height:28px;border-radius:50%;background:var(--jc);color:#fff;font-weight:700;font-size:14px;display:grid;place-items:center;box-shadow:0 0 0 3px #fff}
+.rules4,.roles,.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:20px}
+.kpis{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media(max-width:900px){.rules4,.roles,.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.rules4,.roles,.kpis{grid-template-columns:1fr}}
+.rules4>div,.roles>div{font-size:13.5px;color:var(--tx2);line-height:1.45;padding:14px 0;border-top:2px solid #0E3727}
+.roles>div{border-top-color:var(--line)}
+.rules4 b,.roles b{display:block;color:var(--tx);font-size:15px;margin-bottom:3px}
+.kpis>div{border-radius:18px;background:#0E3727;color:#CFE3D7;padding:18px;font-size:13.5px;line-height:1.4}
+.kpis b{display:block;color:#fff;font-size:24px;letter-spacing:-.02em;margin-bottom:6px}
+.tl{display:grid;grid-template-columns:1fr;gap:4px;overflow-x:auto}
+.tlh,.tlr{display:grid;grid-template-columns:150px repeat(5,minmax(110px,1fr));column-gap:0;align-items:center;min-width:720px}
+.tlh{align-items:start;margin-bottom:8px}
+.tlh>div{padding:0 10px 10px;border-left:1px solid var(--line)}.tlh>div:first-child{border:0}
+.tlh span{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#0E3727;color:#fff;font-size:12px;font-weight:700}
+.tlh b{display:block;font-size:14px;margin:6px 0 2px}.tlh small{display:block;font-size:12px;color:var(--tx2);line-height:1.35}
+.tlr{height:38px;position:relative;grid-template-rows:38px}
+.tlr>*{grid-row:1}
+.tln{font-size:14px;font-weight:700;color:var(--tx)}
+.tlb{height:12px;border-radius:999px;background:linear-gradient(90deg,#B8E2C5,#0E7F34);margin:0 6px}
+.tlr em{justify-self:center;font-style:normal;font-size:11.5px;font-weight:700;background:#FFF1E8;color:#8A3A12;border:1px solid #F4C3A4;border-radius:999px;padding:3px 8px;white-space:nowrap;z-index:1}
+.tlall{justify-self:end;font-style:normal;font-size:11.5px;font-weight:700;color:#fff;background:#0E3727;border-radius:999px;padding:3px 8px;margin-right:6px;z-index:1}
 /* small venue phones (Same screen, three venues) */
 .vn{background:var(--vbg);color:var(--vink)}
 .vn .pic{height:420px;flex:none;position:relative;overflow:hidden}.vn .pic img{width:100%;height:100%;object-fit:cover;transform:scale(1.12)}
@@ -2724,89 +2793,56 @@ header.hero.hero2 h1 em{background:none!important;-webkit-background-clip:border
 </section>
 <!-- ================= HOW WE BUILD ================= -->
 <section class="view" id="v-build">
-  <div class="band"><div class="wrap">
-    <span class="k">How we build</span>
-    <h2>From idea to release, in three moments.</h2>
-    <p class="lead">This is the routine every team follows, whether a person or an AI tool is doing the building. It's short on purpose. Tick things off as you go; ticks are saved in your browser only.</p>
-    <div class="mood">
-      <figure><img src="img/kioskuse.jpg" alt="A guest at a kiosk"><figcaption><b>At arm's length</b>Test kiosks standing up, in daylight, with a queue in mind.</figcaption></figure>
-      <figure><img src="img/qrtable.jpg" alt="A guest ordering on her phone"><figcaption><b>One hand, patchy data</b>Test guest screens on a real phone, outside, on 4G.</figcaption></figure>
-      <figure class="w"><img src="img/prep.jpg" alt="A chef prepping in a café kitchen"><figcaption><b>Through steam, from two metres</b>Test kitchen screens on the pass, mid-prep, with wet hands.</figcaption></figure>
-    </div>
-    <div class="g3" id="steps" style="margin-top:28px;align-items:start"></div>
-  </div></div>
-
-  <div class="band soft"><div class="wrap">
-    <div class="g2">
-      <div>
-        <span class="k">Building with AI</span>
-        <h3 style="font-size:24px">We design in code, with AI tools beside us.</h3>
-        <p>There's no Figma library. Screens are designed directly in code with Claude Code, Codex or similar. The design system already ships rules files for them (AGENTS.md and llms.txt), so every session starts from Nomni's real colours, components and words.</p>
-        <p class="small mute">AI is great for first drafts, every state of a screen, copy in five languages and checking a screenshot against the rules. People still own the judgement: does this help Priya, Mateo, Sam or Marco?</p>
-      </div>
-      <div class="card"><b>A good first prompt</b>
-        <pre id="prompt" style="white-space:pre-wrap;font:13px/1.6 var(--mono);background:var(--bg2);border-radius:12px;padding:14px;margin:10px 0 0">Using the Nomni Design System rules in AGENTS.md, build the [screen] for [Service / POS / Serve / Kitchen / Today &amp; Console / Procure / Supply / Guests / Pay / Order &amp; Kiosk / Voice].
+<div class="sfnav sfbar bnav" id="bnav"><a href="#ch-build" data-b="ch-build" class="on">01 · Build</a><a href="#ch-org" data-b="ch-org">02 · Organise</a><a href="#ch-roll" data-b="ch-roll">03 · Roll out</a></div>
+  <div class="band chap" id="ch-build"><div class="wrap"><div class="chg"><div><span class="chn">01 · Build</span><h2>From idea to release, in three steps.</h2><p class="lead">The routine every team follows, whether a person or an AI tool is doing the building. Tick things off as you go; ticks stay in your browser.</p></div><svg class="chill" viewBox="0 0 260 182" aria-hidden="true"><ellipse cx="130" cy="156" rx="110" ry="9" fill="rgba(14,55,39,.08)"/>
+<path d="M40 120 L130 72 L220 120 L130 168 Z" fill="#fff" stroke="#0E3727" stroke-width="1.4"/><path d="M40 120 v6 L130 174 v-6 M220 120 v6 L130 174" fill="none" stroke="#0E3727" stroke-width="1.4"/>
+<path d="M98 104 L150 76 L176 90 L124 118 Z" fill="#E7F6EC" stroke="#0E3727" stroke-width="1.3"/><path d="M124 118 L176 90 L176 64 L124 92 Z" fill="#fff" stroke="#0E3727" stroke-width="1.3"/><path d="M130 94 L170 72 L170 67 L130 89 Z" fill="#0E7F34"/><path d="M130 101 L160 85 M130 107 L166 88" stroke="#9AB5A6" stroke-width="2"/>
+<g transform="translate(72,104)"><ellipse cx="0" cy="2" rx="9" ry="4" fill="rgba(14,55,39,.2)"/><circle cx="0" cy="-34" r="5" fill="#0E7F34"/><path d="M-7 -27 Q0 -30 7 -27 L8 -12 L5 -12 L4 0 L1 0 L0 -11 L-1 0 L-4 0 L-5 -12 L-8 -12 Z" fill="#0E7F34"/></g>
+<g transform="translate(196,110)"><ellipse cx="0" cy="2" rx="9" ry="4" fill="rgba(14,55,39,.2)"/><circle cx="0" cy="-34" r="5" fill="#E0662B"/><path d="M-7 -27 Q0 -30 7 -27 L8 -12 L5 -12 L4 0 L1 0 L0 -11 L-1 0 L-4 0 L-5 -12 L-8 -12 Z" fill="#E0662B"/></g>
+<g transform="translate(206,44)"><rect x="-40" y="-14" width="80" height="24" rx="12" fill="#fff" stroke="rgba(14,55,39,.2)"/><circle cx="-28" cy="-2" r="3" fill="#E0662B"/><text x="-20" y="2" font-size="10" font-weight="600" fill="#0E3727" font-family="Hanken Grotesk,system-ui">Try it on me</text></g></svg></div></div></div>
+  <div class="band tight"><div class="wrap"><div class="routine"><div class="rstep"><div class="rsh"><span class="rn">1</span><div><h3>Before you design</h3><p>Picture the person, and write the five parts.</p></div></div><div class="rchk"><label><input type="checkbox" data-k="r00"><span><b>Named the person and the moment</b><small>Rush, setup or review: who, where, holding what</small></span></label><label><input type="checkbox" data-k="r01"><span><b>Checked what already exists</b><small>Design system components first, then the other surfaces</small></span></label><label><input type="checkbox" data-k="r02"><span><b>Planned every state</b><small>Empty, loading, offline, error, sold out, busy, agent</small></span></label></div><div class="five"><span>Mode &amp; person</span><span>What it pulls together</span><span>Three moments</span><span>Real-size screens</span><span>Its own rules</span></div><a class="go" href="#surfaces" data-go="pos">See a worked example: POS</a></div><div class="rstep"><div class="rsh"><span class="rn">2</span><div><h3>While you build</h3><p>Build from the system, write like a person.</p></div></div><div class="rchk"><label><input type="checkbox" data-k="r10"><span><b>Design system parts only</b><small>Venue theme on guest screens, Nomni on staff screens</small></span></label><label><input type="checkbox" data-k="r11"><span><b>Words a person would say</b><small>What happened and what to do next, in all five languages</small></span></label><label><input type="checkbox" data-k="r12"><span><b>Agents show their work</b><small>Named, what it did and why, with an easy undo</small></span></label></div></div><div class="rstep"><div class="rsh"><span class="rn">3</span><div><h3>Before you ship</h3><p>Try it where it lives. This is what "done" means.</p></div></div><div class="rchk"><label><input type="checkbox" data-k="r20"><span><b>On the real device, in real light</b><small>Staff screens tried in a pretend rush</small></span></label><label><input type="checkbox" data-k="r21"><span><b>Lint and contrast checks pass</b><small>Tap sizes fit the surface; colour never works alone</small></span></label><label><input type="checkbox" data-k="r22"><span><b>Notes for the next team</b><small>Decision log updated, gaps flagged to the Kit team</small></span></label></div><div class="tphotos"><figure><img src="img/kioskuse.jpg" alt="Testing a kiosk at arm's length"><figcaption>At arm's length</figcaption></figure><figure><img src="img/qrtable.jpg" alt="Testing on a real phone"><figcaption>One hand, patchy data</figcaption></figure><figure><img src="img/kdsline.jpg" alt="Testing the kitchen screen on the pass"><figcaption>Through steam</figcaption></figure></div></div></div></div></div>
+  <div class="band tight"><div class="wrap"><div class="g2" style="align-items:stretch">
+    <div class="aicard"><span class="k">Building with AI</span><h3>We design in code, with AI beside us.</h3><p>No Figma library. Claude Code, Codex or similar start every session from the design system's rules files (AGENTS.md, llms.txt). People still own the judgement.</p>
+      <pre id="prompt">Using the Nomni Design System rules in AGENTS.md, build the [screen] for [Service / POS / Serve / Kitchen / Today &amp; Console / Procure / Supply / Guests / Pay / Order &amp; Kiosk / Voice].
 It's for [who], who is [where, doing what].
 Guest screen? Use the venue theme. Staff screen? Use Nomni's look.
 Show every state: empty, loading, offline, error, sold out, and any agent states.
 Write the words like a person would say them.
-If something isn't in the design system, ask before inventing it.</pre>
-        <button class="btn" id="copyp" type="button" style="margin-top:12px">Copy prompt</button></div>
+If something isn't in the design system, ask before inventing it.</pre><button class="btn" id="copyp" type="button">Copy prompt</button></div>
+    <div class="aicard"><span class="k">When the Kit doesn't have it</span><h3>Four steps, then build.</h3><div class="kflow"><div><span>1</span><b>Check the design system</b><small>101 components; it probably has it</small></div><div><span>2</span><b>Write half a page</b><small>The problem, who it's for, how others solve it</small></div><div><span>3</span><b>The Kit team decides</b><small>A new shared part, or a one-off</small></div><div><span>4</span><b>Build from tokens</b><small>Marked to be replaced when the part lands</small></div></div></div>
+  </div></div></div>
+  <div class="band chap" id="ch-org"><div class="wrap"><div class="chg"><div><span class="chn">02 · Organise</span><h2>Teams built around people, on one shared platform.</h2><p class="lead">In an ideal world, each product team owns one person's job end to end. A platform does the shared work once, and three small teams make everyone faster. Pick a journey to see which teams it crosses; each journey has one senior owner.</p></div><svg class="chill" viewBox="0 0 260 182" aria-hidden="true"><ellipse cx="130" cy="158" rx="100" ry="8" fill="rgba(14,55,39,.08)"/><path d="M50 130 L130 94 L210 130 L130 166 Z" fill="url(#hhatch2)" stroke="#0E3727" stroke-width="1.3"/><path d="M50 130 v6 L130 172 L210 136 v-6 L130 166 Z" fill="#0E3727"/><path d="M50 98 L130 62 L210 98 L130 134 Z" fill="#F3EADF" stroke="#0E3727" stroke-width="1.3"/><path d="M50 98 v6 L130 140 L210 104 v-6 L130 134 Z" fill="#0E3727"/><path d="M50 66 L130 30 L210 66 L130 102 Z" fill="#DDF2E4" stroke="#0E3727" stroke-width="1.3"/><path d="M50 66 v6 L130 108 L210 72 v-6 L130 102 Z" fill="#0E3727"/><path d="M50 34 L130 -2 L210 34 L130 70 Z" fill="#E4E9FB" stroke="#0E3727" stroke-width="1.3"/><path d="M50 34 v6 L130 76 L210 40 v-6 L130 70 Z" fill="#0E3727"/><defs><pattern id="hhatch2" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><rect width="6" height="6" fill="#F7FAF8"/><line x1="0" y1="0" x2="0" y2="6" stroke="#0E3727" stroke-width=".7" opacity=".45"/></pattern></defs><g transform="translate(110,30)"><circle cy="-16" r="3.2" fill="#E0662B"/><path d="M-4.5 -12 Q0 -13.5 4.5 -12 L5 -4 L3 -4 L2.5 2 L.6 2 L0 -4 L-.6 2 L-2.5 2 L-3 -4 L-5 -4 Z" fill="#E0662B"/></g><g transform="translate(140,36)"><circle cy="-16" r="3.2" fill="#F08A4B"/><path d="M-4.5 -12 Q0 -13.5 4.5 -12 L5 -4 L3 -4 L2.5 2 L.6 2 L0 -4 L-.6 2 L-2.5 2 L-3 -4 L-5 -4 Z" fill="#F08A4B"/></g><g transform="translate(120,62)"><circle cy="-16" r="3.2" fill="#0E7F34"/><path d="M-4.5 -12 Q0 -13.5 4.5 -12 L5 -4 L3 -4 L2.5 2 L.6 2 L0 -4 L-.6 2 L-2.5 2 L-3 -4 L-5 -4 Z" fill="#0E7F34"/></g><g transform="translate(150,66)"><circle cy="-16" r="3.2" fill="#2F9E57"/><path d="M-4.5 -12 Q0 -13.5 4.5 -12 L5 -4 L3 -4 L2.5 2 L.6 2 L0 -4 L-.6 2 L-2.5 2 L-3 -4 L-5 -4 Z" fill="#2F9E57"/></g><g transform="translate(126,94)"><circle cy="-16" r="3.2" fill="#0E7F34"/><path d="M-4.5 -12 Q0 -13.5 4.5 -12 L5 -4 L3 -4 L2.5 2 L.6 2 L0 -4 L-.6 2 L-2.5 2 L-3 -4 L-5 -4 Z" fill="#0E7F34"/></g></svg></div></div></div>
+  <div class="band tight"><div class="wrap"><div class="jsel" id="jsel"><span>Journeys:</span><button type="button" data-j="order" style="--jc:#E0662B">Follow an order</button><button type="button" data-j="delivery" style="--jc:#1F36A8">Follow a delivery</button><button type="button" data-j="guest" style="--jc:#A04D62">Follow a guest back in</button><button type="button" data-j="dollar" style="--jc:#0E7F34">Follow a dollar</button><button type="button" data-j="" class="clr">Clear</button></div><div class="org"><div class="olane" style="--lc:#E0662B"><div class="olh"><b>Guests</b><span>Win them, serve them, bring them back</span></div><div class="ots"><div class="otm" data-t="ordering"><b>Ordering</b><span>Order &amp; Kiosk: QR, online, kiosk, pickup, delivery</span><i class="why">One-off guests, fast and simple</i><small>Priya, Ji-woo</small></div><div class="otm" data-t="loyaltyapp"><b>Loyalty &amp; App</b><span>Magic App, credits, rewards, one guest profile</span><i class="why">Regulars; one guest profile shared with Ordering</i><small>Priya</small></div><div class="otm" data-t="growth"><b>Growth</b><span>Guests (audiences, offers, results) and Voice</span><i class="why">Brings people through the door, so it sits with guests</i><small>Ava, Linh</small><em>Phoebe · Reza</em></div></div></div><div class="olane" style="--lc:#0E7F34"><div class="olh"><b>Floor</b><span>Run the shift</span></div><div class="ots"><div class="otm" data-t="frontofhouse"><b>Front of house</b><span>POS, Serve, tap to pay at the table</span><i class="why">Built for the rush, by people who've worked one</i><small>Sam, Leo</small><em>Tessa</em></div><div class="otm" data-t="kitchen"><b>Kitchen</b><span>Kitchen screens, prep, sold out</span><i class="why">The pass has its own pace, light and noise</i><small>Mateo</small></div><div class="otm" data-t="shift"><b>Shift</b><span>Service, the floor manager's tablet</span><i class="why">Service gets its own team so it isn't bolted onto the POS</i><small>Jess</small></div></div></div><div class="olane" style="--lc:#1F36A8"><div class="olh"><b>Office</b><span>Run the business</span></div><div class="ots"><div class="otm" data-t="ownerops"><b>Owner &amp; Ops</b><span>Today &amp; Console, multi-venue setup</span><i class="why">Owners think across venues, not screens</i><small>Marco, Dani</small><em>Mara · Wren</em></div><div class="otm" data-t="supplychain"><b>Supply chain</b><span>Procure, and Supply for central kitchens</span><i class="why">Suppliers and stock are a world of their own</i><small>Bec, Raf</small><em>Cyrus</em></div><div class="otm" data-t="money"><b>Money</b><span>Pay: POS in sync with providers, disputes, fees, Xero</span><i class="why">Payments are specialist; kept apart from payroll</i><small>Helen</small><em>Sloan · Cassian</em></div><div class="otm" data-t="people"><b>People</b><span>Team: rosters, award rates, timesheets, pay runs</span><i class="why">Award rates and payroll are their own expertise</i><small>Linh, Minh</small><em>Otto</em></div></div></div><div class="olane" style="--lc:#353535"><div class="olh"><b>Platform</b><span>Serve the teams above</span></div><div class="ots"><div class="otm" data-t="commercecore"><b>Commerce core</b><span>The shared foundation: menu, orders, guests, stock, money</span><i class="why">Data, agents and connections fail in different ways</i><small>Every team</small></div><div class="otm" data-t="intelligence"><b>Intelligence</b><span>Agent framework, forecasting, limits, audit log</span><i class="why">Owns how every agent behaves and is limited</i><small>Every agent</small><em>Faye</em></div><div class="otm" data-t="connections"><b>Connections</b><span>Payment providers, accounting, delivery apps, suppliers; offline and reliability</span><i class="why">Every outside system, plus offline and reliability</i><small>Every team</small><em>Pax</em></div></div></div>
+      <div class="olane oen" style="--lc:#7A6A3A"><div class="olh"><b>Enabling</b><span>Make every team faster</span></div><div class="ots"><div class="otm" data-t="kitdesignsystem"><b>Kit &amp; design system</b><span>Patterns, venue theming, the rules file, craft</span><small>All teams</small></div><div class="otm" data-t="datainsight"><b>Data &amp; insight</b><span>The numbers behind Today, offer results, team metrics</span><small>All teams</small></div><div class="otm" data-t="fieldresearch"><b>Field research</b><span>Time behind the counter, on the pass and in back offices</span><small>All teams</small></div></div></div>
     </div>
+    
+    <div class="rules4"><div><b>One home per agent</b>Its team owns its behaviour, limits and mistakes.</div><div><b>Kit is the contract</b>A shared pattern is built once, reused, never rebuilt.</div><div><b>Platform serves</b>Its roadmap comes from the teams above.</div><div><b>Every team</b>A PM, a designer, engineers and someone from hospitality.</div></div>
+    <div class="roles"><div><b>Core Kit team</b>Owns the north star, venue theming and this routine</div><div><b>Product teams</b>Build with Kit and flag gaps early</div><div><b>Design system team</b>Owns brand, tokens and components (v2.6.1)</div><div><b>Leadership</b>Signs off brand decisions and the rollout order</div></div>
+    <p class="small" style="margin-top:14px;color:var(--tx2)">Roughly 13 teams of 5–8 plus enabling teams: about 90–120 people. Names in small text are the people from the Kit each team designs for; green tags are the agents it owns.</p>
   </div></div>
+  <div class="pxband" data-pxband><div class="pximg" style="background-image:url(img/harbour.jpg)"></div><div class="wrap"><p class="q">Start small. One venue, one team, one surface.</p><p class="s">Then grow, with the patterns already solved.</p></div></div>
+  <div class="band chap" id="ch-roll"><div class="wrap"><div class="chg"><div><span class="chn">03 · Roll out</span><h2>Five steps, one team at a time.</h2><p class="lead">Start with one real venue, prove it, then grow. Dates come once we know who's on the team.</p></div><svg class="chill" viewBox="0 0 260 182" aria-hidden="true"><ellipse cx="130" cy="158" rx="112" ry="8" fill="rgba(14,55,39,.08)"/><path d="M20 140 C 80 140, 70 90, 130 90 S 190 40, 240 40" fill="none" stroke="#0E3727" stroke-width="16" stroke-linecap="round"/><path d="M20 140 C 80 140, 70 90, 130 90 S 190 40, 240 40" fill="none" stroke="#fff" stroke-width="1.6" stroke-dasharray="6 7"/><g transform="translate(28,126)"><line x1="0" y1="0" x2="0" y2="14" stroke="#0E3727" stroke-width="1.4"/><circle cy="-6" r="10" fill="#0E7F34"/><text y="-2" text-anchor="middle" font-size="11" font-weight="700" fill="#fff" font-family="Hanken Grotesk,system-ui">1</text></g><g transform="translate(78,104)"><line x1="0" y1="0" x2="0" y2="14" stroke="#0E3727" stroke-width="1.4"/><circle cy="-6" r="10" fill="#0E7F34"/><text y="-2" text-anchor="middle" font-size="11" font-weight="700" fill="#fff" font-family="Hanken Grotesk,system-ui">2</text></g><g transform="translate(130,76)"><line x1="0" y1="0" x2="0" y2="14" stroke="#0E3727" stroke-width="1.4"/><circle cy="-6" r="10" fill="#0E7F34"/><text y="-2" text-anchor="middle" font-size="11" font-weight="700" fill="#fff" font-family="Hanken Grotesk,system-ui">3</text></g><g transform="translate(182,50)"><line x1="0" y1="0" x2="0" y2="14" stroke="#0E3727" stroke-width="1.4"/><circle cy="-6" r="10" fill="#0E7F34"/><text y="-2" text-anchor="middle" font-size="11" font-weight="700" fill="#fff" font-family="Hanken Grotesk,system-ui">4</text></g><g transform="translate(236,26)"><line x1="0" y1="0" x2="0" y2="14" stroke="#0E3727" stroke-width="1.4"/><circle cy="-6" r="10" fill="#E0662B"/><text y="-2" text-anchor="middle" font-size="11" font-weight="700" fill="#fff" font-family="Hanken Grotesk,system-ui">5</text></g></svg></div></div></div>
+  <div class="band tight"><div class="wrap"><div class="tl"><div class="tlh"><div></div><div><span>1</span><b>Know what we have</b><small>Done when: We know every screen and who owns it</small></div><div><span>2</span><b>Theming and gaps</b><small>Done when: Theming works for one real venue</small></div><div><span>3</span><b>Shared guest parts</b><small>Done when: Parts in the design system, every state</small></div><div><span>4</span><b>Three pilots</b><small>Done when: Three flows live and reviewed</small></div><div><span>5</span><b>Everyone in</b><small>Done when: Our measures are met</small></div></div><div class="tlr"><div class="tln">Owner &amp; Ops</div><div class="tlb" style="grid-column:3/7"></div><em style="grid-column:5">Pilot: menu edit</em><i class="tlall" style="grid-column:6">All in</i></div><div class="tlr"><div class="tln">Shift</div><div class="tlb" style="grid-column:3/7"></div><em style="grid-column:5">Pilot: 86 and waitlist</em><i class="tlall" style="grid-column:6">All in</i></div><div class="tlr"><div class="tln">Front of house</div><div class="tlb" style="grid-column:3/7"></div><em style="grid-column:5">Pilot: checkout</em><i class="tlall" style="grid-column:6">All in</i></div><div class="tlr"><div class="tln">Kitchen</div><div class="tlb" style="grid-column:3/7"></div><i class="tlall" style="grid-column:6">All in</i></div><div class="tlr"><div class="tln">Supply chain</div><div class="tlb" style="grid-column:3/7"></div><i class="tlall" style="grid-column:6">All in</i></div><div class="tlr"><div class="tln">Money</div><div class="tlb" style="grid-column:3/7"></div><i class="tlall" style="grid-column:6">All in</i></div><div class="tlr"><div class="tln">People</div><div class="tlb" style="grid-column:3/7"></div><em style="grid-column:5">Pilot: rosters</em><i class="tlall" style="grid-column:6">All in</i></div><div class="tlr"><div class="tln">Ordering</div><div class="tlb" style="grid-column:4/7"></div><em style="grid-column:5">Pilot: kiosk order</em><i class="tlall" style="grid-column:6">All in</i></div><div class="tlr"><div class="tln">Loyalty &amp; App</div><div class="tlb" style="grid-column:4/7"></div><i class="tlall" style="grid-column:6">All in</i></div><div class="tlr"><div class="tln">Growth</div><div class="tlb" style="grid-column:4/7"></div><em style="grid-column:5">Pilot: pickup by phone</em><i class="tlall" style="grid-column:6">All in</i></div></div><p class="small" style="margin-top:10px;color:var(--tx2)">Bars start when a team adopts design system tokens; dots mark each team's first full flow. Web screens go first; the native app takes colours and type first and its own components later.</p>
+    <span class="k" style="margin-top:36px;display:inline-flex">How we'll know it's working</span>
+    <div class="kpis"><div><b>First time</b>New screens pass lint first time</div><div><b>No help</b>Guests and staff move between surfaces unaided</div><div><b>Fewer</b>One-off components each quarter</div><div><b>Zero</b>Venue themes needing a manual fix</div><div><b>Heard</b>What teams say each quarter</div></div>
+  </div></div>
+</section>
 
+
+<section class="view" id="v-details">
   <div class="band"><div class="wrap">
-    <div class="g2">
-      <div class="card"><h3>Done means</h3><ul id="dod" class="small" style="padding-left:18px;margin:0"></ul></div>
-      <div class="card"><h3>When Kit doesn't have the answer</h3><ol class="small" style="padding-left:18px;margin:0">
-        <li>Check the design system first. It has 101 components and probably has it.</li>
-        <li>If not, write half a page: the problem, who it's for, and how others solve it.</li>
-        <li>The core Kit team decides with you: new shared part, or a one-off.</li>
-        <li>Until then, build it from design system tokens and mark it to be replaced.</li></ol></div>
+    <span class="k">The details</span>
+    <h2>Kit next to Design System v2.6.1</h2>
+    <p class="lead">Where Kit follows the design system, where it adds something, and what we'd suggest back to the design system team. Kit follows v2.6.1 wherever the two differ.</p>
+    <div class="mood" style="grid-template-columns:1.5fr 1fr 1fr">
+      <figure class="w"><img src="img/glare.jpg" alt="Harsh sunlight across a café counter and screen"><figcaption><b>Why the details matter</b>Contrast, tap size and type size decide whether this works at 12:30 on a Friday.</figcaption></figure>
+      <figure><img src="img/posuse.jpg" alt="A barista ringing up an order on the counter POS"><figcaption><b>Every role</b>A barista on the counter, mid-rush, with a queue out the door.</figcaption></figure>
+      <figure><img src="img/delivery.jpg" alt="A chef checking a delivery"><figcaption><b>Every place</b>At the back door at 6:40am, in the cold.</figcaption></figure>
     </div>
-  </div></div>
-  <div class="band"><div class="wrap">
-    <span class="k">The surface template</span>
-    <h2>Five parts before a sprint.</h2>
-    <p class="lead">Every surface in Kit is written up the same way, and a new surface gets the same five parts before anyone writes code. Use the Surfaces tab as the worked examples.</p>
-    <div class="tpl"><div><em>01</em><b>Mode and person</b><span>Floor, office or guest. One named person, their device, their time, their sizes.</span></div><div><em>02</em><b>What it pulls together</b><span>Which products and agents feed it, and where its decisions go.</span></div><div><em>03</em><b>Three moments</b><span>The moments that make or break it, in the order they happen.</span></div><div><em>04</em><b>Real-size screens</b><span>Built at device size to v2.6.1, with notes on what each part does.</span></div><div><em>05</em><b>Its own rules</b><span>Six rules that settle arguments for this surface only.</span></div></div>
-    <a class="go" href="#surfaces" data-go="pos">See a worked example: POS</a>
-  </div></div>
-    <div class="band" id="teams"><div class="wrap">
-    <span class="k">How we organise</span>
-    <h2>Teams built around people, on one shared platform.</h2>
-    <p class="lead">In an ideal world, every product team owns one person's job end to end, the way each Surfaces section starts with one person in one moment. Underneath, a platform does the shared work once, and three small teams make everyone else faster.</p>
-    <div class="org"><div class="olane" style="--lc:#E0662B"><div class="olh"><b>Guests</b><span>Win them, serve them, bring them back</span></div><div class="ots"><div class="otm"><b>Ordering</b><span>Order &amp; Kiosk: QR, online, kiosk, pickup, delivery</span><small>Priya, Ji-woo</small></div><div class="otm"><b>Loyalty &amp; App</b><span>Magic App, credits, rewards, one guest profile</span><small>Priya</small></div><div class="otm"><b>Growth</b><span>Guests (audiences, offers, results) and Voice</span><small>Ava, Linh</small><em>Phoebe · Reza</em></div></div></div><div class="olane" style="--lc:#0E7F34"><div class="olh"><b>Floor</b><span>Run the shift</span></div><div class="ots"><div class="otm"><b>Front of house</b><span>POS, Serve, tap to pay at the table</span><small>Sam, Leo</small><em>Tessa</em></div><div class="otm"><b>Kitchen</b><span>Kitchen screens, prep, sold out</span><small>Mateo</small></div><div class="otm"><b>Shift</b><span>Service, the floor manager's tablet</span><small>Jess</small></div></div></div><div class="olane" style="--lc:#1F36A8"><div class="olh"><b>Office</b><span>Run the business</span></div><div class="ots"><div class="otm"><b>Owner &amp; Ops</b><span>Today &amp; Console, multi-venue setup</span><small>Marco, Dani</small><em>Mara · Wren</em></div><div class="otm"><b>Supply chain</b><span>Procure, and Supply for central kitchens</span><small>Bec, Raf</small><em>Cyrus</em></div><div class="otm"><b>Money</b><span>Pay: POS in sync with providers, disputes, fees, Xero</span><small>Helen</small><em>Sloan · Cassian</em></div><div class="otm"><b>People</b><span>Team: rosters, award rates, timesheets, pay runs</span><small>Linh, Minh</small><em>Otto</em></div></div></div><div class="olane" style="--lc:#353535"><div class="olh"><b>Platform</b><span>Serve the teams above</span></div><div class="ots"><div class="otm"><b>Commerce core</b><span>The shared foundation: menu, orders, guests, stock, money</span><small>Every team</small></div><div class="otm"><b>Intelligence</b><span>Agent framework, forecasting, limits, audit log</span><small>Every agent</small><em>Faye</em></div><div class="otm"><b>Connections</b><span>Payment providers, accounting, delivery apps, suppliers; offline and reliability</span><small>Every team</small><em>Pax</em></div></div></div>
-      <div class="olane oen" style="--lc:#7A6A3A"><div class="olh"><b>Enabling</b><span>Make every team faster</span></div><div class="ots"><div class="otm"><b>Kit &amp; design system</b><span>Patterns, venue theming, the rules file, craft</span><small>All teams</small></div><div class="otm"><b>Data &amp; insight</b><span>The numbers behind Today, offer results, team metrics</span><small>All teams</small></div><div class="otm"><b>Field research</b><span>Time behind the counter, on the pass and in back offices</span><small>All teams</small></div></div></div>
-    </div>
-    <p class="small" style="margin-top:12px;color:var(--tx2)">Each team: a product manager, a designer, engineers, and someone who has worked in hospitality. Names in small text are the people from the Kit each team designs for; green tags are the agents it owns.</p>
-  </div></div>
-  <div class="band soft"><div class="wrap">
-    <span class="k">Why it's shaped this way</span>
-    <h2>One person, one team.</h2>
-    <div class="notes">
-      <div><b>Teams map to people, not features</b>Front of house is Sam and Leo, Kitchen is Mateo, Shift is Jess, Money is Helen. A team can always ask: does this help our person, in their moment?</div>
-      <div><b>Ordering and Loyalty are separate</b>A one-off guest at a QR code and a regular in the app want different things. Both read from one guest profile in Commerce core.</div>
-      <div><b>Shift gets its own team</b>Service pulls together everything the floor manager needs, and is easy to neglect when it's bolted onto the POS.</div>
-      <div><b>Money and People are separate</b>Payments and payroll are both specialist, with different risks and different experts.</div>
-      <div><b>Growth sits with guests</b>Ava works at a desk, but Guests exists to bring people through the door, so it lives next to Ordering and the app.</div>
-      <div><b>Platform is three teams</b>The data, the agents and the outside connections fail in different ways and need different skills.</div>
-    </div>
-  </div></div>
-  <div class="band"><div class="wrap">
-    <span class="k">What holds it together</span>
-    <h2>Journeys cross teams. Someone owns each one.</h2>
-    <p class="lead">The four threads in the Big picture each cross three or more teams. Each has one senior owner who reviews the whole journey every quarter, whoever owns the screens.</p>
-    <div class="jown">
-      <div><b>Follow an order</b><span>Ordering → Commerce core → Kitchen → Front of house → Money → Loyalty</span></div>
-      <div><b>Follow a delivery</b><span>Intelligence → Supply chain → Connections → Shift → Kitchen → Owner &amp; Ops</span></div>
-      <div><b>Follow a guest back in</b><span>Growth → Intelligence → Loyalty &amp; App → Front of house → Data &amp; insight</span></div>
-      <div><b>Follow a dollar</b><span>Front of house → Connections → Money → Owner &amp; Ops</span></div>
-    </div>
-    <div class="g2" style="margin-top:24px">
-      <ul style="margin:0;padding-left:20px;color:var(--tx2)"><li style="margin:8px 0"><b style="color:var(--tx)">One home per agent.</b> The team that owns an agent owns its behaviour, its limits and its mistakes.</li><li style="margin:8px 0"><b style="color:var(--tx)">Kit is the contract between teams.</b> A shared pattern is built once by its owner and reused, never rebuilt.</li></ul>
-      <ul style="margin:0;padding-left:20px;color:var(--tx2)"><li style="margin:8px 0"><b style="color:var(--tx)">Platform serves, it doesn't set direction.</b> Its roadmap comes from what the teams above need.</li><li style="margin:8px 0"><b style="color:var(--tx)">The cost.</b> About 13 teams of 5–8 people plus enabling teams: roughly 90–120 people. Without journey owners, one guest visit ends up spread across five roadmaps.</li></ul>
-    </div>
+    <div class="scroll"><table class="tbl stack"><thead><tr><th>Topic</th><th>Design System v2.6.1</th><th>Kit</th><th>Status</th></tr></thead><tbody id="cmp"></tbody></table></div>
+    <h3 style="margin-top:36px">Small inconsistencies we spotted in v2.6.1</h3>
+    <p class="small mute">Worth a quick fix by the design system team; none of them block Kit.</p>
+    <ul class="small" id="incons" style="padding-left:18px;color:var(--tx2)"></ul>
   </div></div>
   <div class="band warm"><div class="wrap">
     <div class="g2" style="align-items:start">
@@ -2823,48 +2859,6 @@ If something isn't in the design system, ask before inventing it.</pre>
         </div>
       </div>
     </div>
-  </div></div>
-  <div class="pxband" data-pxband><div class="pximg" style="background-image:url(img/market.jpg)"></div><div class="wrap"><p class="q">Start small. One venue, one team, one surface.</p><p class="s">Then grow, with the patterns already solved.</p></div></div>
-  <div class="band"><div class="wrap">
-    <span class="k">Getting there</span>
-    <h2>Five steps, one team at a time.</h2>
-    <p class="lead">Each step ends with something the core team can point to. We haven't put dates on them yet; that comes once we know who's on the team.</p>
-    <figure class="still" style="margin-top:28px"><img src="img/harbour.jpg" alt="A quiet Sydney street at dawn as a cook carries herbs into a restaurant"><figcaption><span class="time">Step one</span><b>Start with one real venue, then grow.</b>Every phase is proven in a café like Tilly's before it reaches the rest of the group.</figcaption></figure>
-    <div id="phases" class="phases" style="margin-top:28px"></div>
-  </div></div>
-  <div class="band soft"><div class="wrap">
-    <h3 style="font-size:22px">Who moves when</h3>
-    <p class="small mute">Our suggestion. Web screens go first because their parts are ready soonest; the native app takes the colours and type first and its own components later.</p>
-    <div class="lanes" id="lanes" style="margin-top:16px"></div>
-    <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:12px" class="tiny"><span><span class="mk m1">Starts</span> uses design system tokens</span><span><span class="mk m2">Pilot</span> first full flow</span><span><span class="mk m3">All in</span> everything new built with Kit</span></div>
-  </div></div>
-  <div class="band"><div class="wrap"><div class="g2">
-    <div class="card"><h3>Who does what</h3><ul class="small" style="padding-left:18px;margin:0;color:var(--tx2)">
-      <li><b style="color:var(--tx)">Core Kit team</b> owns the north star, venue theming and this routine, and decides on new shared parts with the design system team.</li>
-      <li><b style="color:var(--tx)">Product teams</b> build their features with Kit and flag gaps early.</li>
-      <li><b style="color:var(--tx)">Design system team</b> owns the brand, tokens and components (v2.6.1), and reviews Kit's suggestions.</li>
-      <li><b style="color:var(--tx)">Leadership</b> signs off brand decisions and the rollout order.</li></ul></div>
-    <div class="card"><h3>How we'll know it's working</h3><ul class="small" style="padding-left:18px;margin:0;color:var(--tx2)">
-      <li>New screens pass the design system's lint first time</li><li>Guests and staff move between surfaces without help</li><li>Fewer one-off components each quarter</li><li>Venue themes that needed a manual fix</li><li>What product teams say when we ask them each quarter</li></ul>
-      <p class="tiny mute" style="margin:10px 0 0">Targets get set with the teams in step one.</p></div>
-  </div></div></div>
-</section>
-
-<!-- ================= DETAILS ================= -->
-<section class="view" id="v-details">
-  <div class="band"><div class="wrap">
-    <span class="k">The details</span>
-    <h2>Kit next to Design System v2.6.1</h2>
-    <p class="lead">Where Kit follows the design system, where it adds something, and what we'd suggest back to the design system team. Kit follows v2.6.1 wherever the two differ.</p>
-    <div class="mood" style="grid-template-columns:1.5fr 1fr 1fr">
-      <figure class="w"><img src="img/glare.jpg" alt="Harsh sunlight across a café counter and screen"><figcaption><b>Why the details matter</b>Contrast, tap size and type size decide whether this works at 12:30 on a Friday.</figcaption></figure>
-      <figure><img src="img/posuse.jpg" alt="A barista ringing up an order on the counter POS"><figcaption><b>Every role</b>A barista on the counter, mid-rush, with a queue out the door.</figcaption></figure>
-      <figure><img src="img/delivery.jpg" alt="A chef checking a delivery"><figcaption><b>Every place</b>At the back door at 6:40am, in the cold.</figcaption></figure>
-    </div>
-    <div class="scroll"><table class="tbl stack"><thead><tr><th>Topic</th><th>Design System v2.6.1</th><th>Kit</th><th>Status</th></tr></thead><tbody id="cmp"></tbody></table></div>
-    <h3 style="margin-top:36px">Small inconsistencies we spotted in v2.6.1</h3>
-    <p class="small mute">Worth a quick fix by the design system team; none of them block Kit.</p>
-    <ul class="small" id="incons" style="padding-left:18px;color:var(--tx2)"></ul>
   </div></div>
 
   <div class="band warm" id="guard"><div class="wrap"><div class="g2" style="align-items:center">
@@ -3046,29 +3040,15 @@ new ResizeObserver(fit).observe(document.body);
 const bel=[['Service comes first.','If it slows someone down in the rush, it\'s wrong, however good it looks.','#E2FFE6'],['Guests come for the food.','On guest screens the venue leads. Nomni stays a small line at the bottom.','#FDE3CF'],['Calm until it matters.','Quiet screens, one clear next step. Things only get loud when something needs a person.','#DDF3FC'],['Nothing moves without a reason.','Keys, buttons and prices stay where people learned them. The same item behaves the same everywhere.','#EFEAFF'],['Agents show their work.','Every agent has a name, says what it did and why, and can be undone.','#E2FFE6'],['Everyone can read it.','In sunlight, through steam, in five languages, for every guest and every member of staff.','#FFF1D6'],['The back office deserves care too.','Procure, Supply, Pay and Console get the same attention as the kiosk. People spend hours in them.','#FFE0EA'],['One team, one system.','We build from the same parts so each new screen makes the next one easier.','#E9EEE9']];
 $('beliefs').innerHTML=bel.map(([t,d,c],i)=>`<div class="belief"><span class="n" style="background:${c};color:#0E3727">${i+1}</span><div><h3>${t}</h3><p>${d}</p></div></div>`).join('');
 
-/* steps */
-const cols=[['Before you design',[['Picture the person','Who is it for, and where are they standing?',['Named the person and the moment: rush, setup or review','Picked the surface, and so the look: venue or Nomni']],['Look before you draw','Most things already exist.',['Checked the design system\'s components first','Looked at how the same task works on the other surfaces']],['Plan every state','The happy path is the smallest part.',['Empty, loading, offline and error','Sold out (86), closed and busy','What an agent does here, if anything']]]],
-['While you build',[['Build from the system','The quickest way to look like Nomni.',['Design system colours, sizes and components only','Venue theme on guest screens, Nomni look on staff screens']],['Write like a person','Read it out loud.',['Say what happened and what to do next','Checked in all five launch languages']],['Let agents show their work','Only if an agent is involved.',['Named agent, what it did, why','An easy way to undo it']]]],
-['Before you ship',[['Try it where it lives','Prototypes lie about glare and gloves.',['On the real device, at real distance, in real light','Staff screens tried in a pretend rush']],['Make sure everyone can use it','The design system checks the basics for you.',['Design system lint and contrast checks pass','Tap sizes fit the surface; colour never works alone']],['Leave notes for the next team','So nobody solves it twice.',['Anything new written in the decision log','Gaps flagged to the core Kit team']]]]];
-const drawSteps=()=>{$('steps').innerHTML=cols.map(([h,st],ci)=>`<div class="col"><div class="colhead"><i>${ci+1}</i><b>${h}</b></div>${st.map(([t,d,c],si)=>`<div class="st"><h4>${t}</h4><p class="small mute" style="margin:0 0 6px">${d}</p>${c.map((x,j)=>{const k=`s${ci}${si}${j}`;return `<label><input type="checkbox" data-k="${k}" ${store[k]?'checked':''}><span>${esc(x)}</span></label>`}).join('')}</div>`).join('')}</div>`).join('')};
-drawSteps();
-$('steps').addEventListener('change',e=>{const k=e.target.dataset.k;if(!k)return;store[k]=e.target.checked;save();});
-$('dod').innerHTML=['Built only from design system parts','Every state designed and built','Passes the design system lint and contrast checks','Words read well in all five languages','Any agent work is named, explained and undoable','Tried on the real device','Decision log updated'].map(x=>`<li style="padding:3px 0">${x}</li>`).join('');
+/* how we build: routine, journeys, sub-nav */
+document.querySelectorAll('.routine input[data-k]').forEach(i=>{i.checked=!!store[i.dataset.k];i.addEventListener('change',()=>{store[i.dataset.k]=i.checked;save()})});
 $('copyp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('prompt').textContent);$('copyp').textContent='Copied'}catch(e){$('copyp').textContent='Select the text to copy'}setTimeout(()=>$('copyp').textContent='Copy prompt',2000)});
-
-/* rollout */
-const ph=[['Get to know what we have',['Every surface listed, with screenshots','Compared against the design system','Core Kit team named','Chats with cooks, servers and owners'],'We know every screen and who owns it'],
-['Venue theming and the gaps',['Venue theming rules and contrast check','Table and order states','Kiosk, kitchen and POS components at their real sizes','Fonts for Chinese, Japanese and Korean'],'Theming works for one real venue'],
-['Shared guest parts',['Item card, choices sheet, cart','Order status and kiosk welcome','Built into the design system with its team'],'Parts in the design system, every state'],
-['Three pilots',['Menu edit to publish (Console)','Kiosk order (Kiosk)','Checkout (POS)'],'Three flows live and reviewed'],
-['Everyone in',['All new work built with Kit','Older screens move over, most-used first','Every repo points its AI tools at the design system'],'Our measures are met']];
-$('phases').innerHTML=ph.map(([t,l,g],i)=>`<div class="ph5"><span class="num">${i+1}</span><h4>${t}</h4><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul><div class="gate"><b>Done when:</b> ${g}</div></div>`).join('');
-const M={s:'<span class="mk m1">Starts</span>',a:'<span class="mk m3">All in</span>',n:'<span class="mk m3">Native parts</span>'},P=x=>`<span class="mk m2">Pilot: ${x}</span>`;
-const lanes=[['Today & Console','','s','',P('menu edit'),'a'],['Service','','s','',P('86 and waitlist'),'a'],['Procure & Supply','','s','','','a'],['Guests & Pay','','s','','','a'],['Order (online & QR)','','','s','','a'],['Kiosk','','','s',P('kiosk order'),'a'],['POS, Serve & Kitchen','','s','',P('checkout'),'a'],['Voice','','','s',P('pickup by phone'),'a'],['Team','','s','',P('rosters'),'a'],['Magic App','','','s','','n']];
-const pn=['1 · Know','2 · Theming','3 · Guest parts','4 · Pilots','5 · Everyone'];
-let lh=`<div class="hd">Team</div>${pn.map(p=>`<div class="hd">${p}</div>`).join('')}`;
-lanes.forEach(r=>{lh+=`<div class="tm">${r[0]}</div>`;r.slice(1).forEach((c,i)=>{const v=M[c]||c;lh+=`<div data-p="${pn[i]}"${v?'':' class="e"'}>${v}</div>`})});
-$('lanes').innerHTML=lh;
+(()=>{const J={"order": {"c": "#E0662B", "t": ["ordering", "commercecore", "kitchen", "frontofhouse", "money", "loyaltyapp"]}, "delivery": {"c": "#1F36A8", "t": ["intelligence", "supplychain", "connections", "shift", "kitchen", "ownerops"]}, "guest": {"c": "#A04D62", "t": ["growth", "intelligence", "loyaltyapp", "frontofhouse", "datainsight"]}, "dollar": {"c": "#0E7F34", "t": ["frontofhouse", "connections", "money", "ownerops"]}};const org=document.querySelector('#v-build .org');const sel=$('jsel');if(!org||!sel)return;
+const set=k=>{sel.querySelectorAll('button').forEach(b=>b.classList.toggle('on',!!k&&b.dataset.j===k));org.querySelectorAll('.otm').forEach(t=>{t.removeAttribute('data-n');t.style.removeProperty('--jc')});org.classList.toggle('jon',!!k);if(!k)return;const j=J[k];j.t.forEach((id,i)=>{const t=org.querySelector('.otm[data-t="'+id+'"]');if(t){t.dataset.n=i+1;t.style.setProperty('--jc',j.c)}})};
+sel.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;set(b.classList.contains('on')?'':b.dataset.j)})})();
+(()=>{const nav=$('bnav');if(!nav)return;const top=()=>{nav.style.top=tabsH()+'px'};addEventListener('resize',top);top();
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const el=$(a.dataset.b);window.scrollTo({top:el.getBoundingClientRect().top+scrollY-nav.offsetHeight-tabsH()+1,behavior:'smooth'})}));
+let t=false;addEventListener('scroll',()=>{if(t)return;t=true;requestAnimationFrame(()=>{t=false;if(!$('v-build').classList.contains('on'))return;const y=nav.offsetHeight+tabsH()+60;let cur='ch-build';['ch-build','ch-org','ch-roll'].forEach(id=>{if($(id).getBoundingClientRect().top<=y)cur=id});nav.querySelectorAll('a').forEach(a=>a.classList.toggle('on',a.dataset.b===cur))})},{passive:true})})();
 
 /* details */
 const S={a:'<span class="pill ok">Aligned</span>',k:'<span class="pill info">Kit adds</span>',p:'<span class="pill warn">Suggest back</span>'};
