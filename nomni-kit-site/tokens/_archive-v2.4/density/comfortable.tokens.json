@@ -1,0 +1,15 @@
+{
+  "$description": "Density: comfortable. Default desk and tablet.",
+  "density": {
+    "$type": "dimension",
+    "control-h": {
+      "$value": "{size.control.comfortable}"
+    },
+    "row-h": {
+      "$value": "{size.row.comfortable}"
+    },
+    "target-min": {
+      "$value": "{size.target.pointer}"
+    }
+  }
+}

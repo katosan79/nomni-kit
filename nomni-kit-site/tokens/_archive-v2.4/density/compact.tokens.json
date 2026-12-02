@@ -1,0 +1,15 @@
+{
+  "$description": "Density: compact. Dense admin tables.",
+  "density": {
+    "$type": "dimension",
+    "control-h": {
+      "$value": "{size.control.compact}"
+    },
+    "row-h": {
+      "$value": "{size.row.compact}"
+    },
+    "target-min": {
+      "$value": "{size.target.pointer}"
+    }
+  }
+}

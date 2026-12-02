@@ -1,0 +1,1623 @@
+{
+  "$description": "Nomni Design System v2.6.1 primitives. Components never read these directly.",
+  "color": {
+    "$type": "color",
+    "green": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1647,
+          0.7843,
+          0.3922
+        ],
+        "hex": "#2ac864"
+      },
+      "$description": "Spring. Fills only, never text on light (2.2:1).",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--nomni-green"
+        }
+      }
+    },
+    "fern": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0706,
+          0.6078,
+          0.2549
+        ],
+        "hex": "#129b41"
+      },
+      "$description": "Fern. Primary button fill + standalone accent text (3.6:1, button scale).",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--nomni-fern"
+        }
+      }
+    },
+    "green-dark": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0275,
+          0.4039,
+          0.0824
+        ],
+        "hex": "#076715"
+      },
+      "$description": "Spinach. Links, strokes, status text on mint.",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--nomni-green-dark"
+        }
+      }
+    },
+    "forest": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0549,
+          0.2157,
+          0.1529
+        ],
+        "hex": "#0e3727"
+      },
+      "$description": "Seaweed. Text and deep surfaces.",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--nomni-forest"
+        }
+      }
+    },
+    "paper": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "hex": "#ffffff"
+      },
+      "$description": "Porcelain. Cards.",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--nomni-paper"
+        }
+      }
+    },
+    "cream": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9608,
+          0.949,
+          0.9373
+        ],
+        "hex": "#f5f2ef"
+      },
+      "$description": "App cream. Product background. (Docs table calls #FAF7E9 'cream'; see DECISIONS.md.)",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--nomni-cream"
+        }
+      }
+    },
+    "bone": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9804,
+          0.9686,
+          0.9137
+        ],
+        "hex": "#faf7e9"
+      },
+      "$description": "Brand cream.",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--nomni-bone"
+        }
+      }
+    },
+    "mint": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8863,
+          1.0,
+          0.902
+        ],
+        "hex": "#e2ffe6"
+      },
+      "$description": "Mint. OK status background.",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--nomni-mint"
+        }
+      }
+    },
+    "stone": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.7373,
+          0.7373,
+          0.7373
+        ],
+        "hex": "#bcbcbc"
+      },
+      "$description": "Stone. Disabled fills, rules. Never text.",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--nomni-stone"
+        }
+      }
+    },
+    "ink": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0667,
+          0.0667,
+          0.0667
+        ],
+        "hex": "#111111"
+      },
+      "$description": "Ink.",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--nomni-ink"
+        }
+      }
+    },
+    "charcoal": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.2078,
+          0.2078,
+          0.2078
+        ],
+        "hex": "#353535"
+      },
+      "$description": "Charcoal. Persistent nav chrome; does not flip with theme.",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--nomni-charcoal"
+        }
+      }
+    },
+    "sun": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9608,
+          0.7608,
+          0.098
+        ],
+        "hex": "#f5c219"
+      },
+      "$description": "Suite hue.",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--nomni-sun"
+        }
+      }
+    },
+    "tangerine": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9451,
+          0.4941,
+          0.2118
+        ],
+        "hex": "#f17e36"
+      },
+      "$description": "Suite hue.",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--nomni-tangerine"
+        }
+      }
+    },
+    "rose": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9333,
+          0.2941,
+          0.5294
+        ],
+        "hex": "#ee4b87"
+      },
+      "$description": "Suite hue.",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--nomni-rose"
+        }
+      }
+    },
+    "sky": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.2471,
+          0.7647,
+          0.9843
+        ],
+        "hex": "#3fc3fb"
+      },
+      "$description": "Suite hue.",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--nomni-sky"
+        }
+      }
+    },
+    "teal": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0902,
+          0.702,
+          0.6392
+        ],
+        "hex": "#17b3a3"
+      },
+      "$description": "Suite hue.",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--nomni-teal"
+        }
+      }
+    },
+    "blue": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.2471,
+          0.5412,
+          0.9843
+        ],
+        "hex": "#3f8afb"
+      },
+      "$description": "Suite hue.",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--nomni-blue"
+        }
+      }
+    },
+    "violet": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.498,
+          0.4157,
+          0.8157
+        ],
+        "hex": "#7f6ad0"
+      },
+      "$description": "Suite hue.",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--nomni-violet"
+        }
+      }
+    },
+    "magenta": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.6902,
+          0.3686,
+          0.7529
+        ],
+        "hex": "#b05ec0"
+      },
+      "$description": "Suite hue.",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--nomni-magenta"
+        }
+      }
+    },
+    "red": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8706,
+          0.2353,
+          0.2471
+        ],
+        "hex": "#de3c3f"
+      },
+      "$description": "Suite hue.",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--nomni-red"
+        }
+      }
+    },
+    "lime": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.6549,
+          0.8,
+          0.1333
+        ],
+        "hex": "#a7cc22"
+      },
+      "$description": "Suite hue.",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--nomni-lime"
+        }
+      }
+    },
+    "gold": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.7882,
+          0.6745,
+          0.3412
+        ],
+        "hex": "#c9ac57"
+      },
+      "$description": "Suite hue.",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--nomni-gold"
+        }
+      }
+    }
+  },
+  "agent": {
+    "$type": "color",
+    "controller": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0549,
+          0.2157,
+          0.1529
+        ],
+        "hex": "#0e3727"
+      },
+      "$description": "Sloan · Cash & margin. Hue lives in the avatar, never the glow.",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--agent-controller",
+          "v261-expression": "var(--nomni-forest)"
+        }
+      }
+    },
+    "procurement": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.5294,
+          0.2706,
+          0.2118
+        ],
+        "hex": "#874536"
+      },
+      "$description": "Cyrus · Procurement. Hue lives in the avatar, never the glow.",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--agent-procurement",
+          "v261-expression": "color-mix(in oklab, var(--nomni-red) 56%, var(--nomni-forest))"
+        }
+      }
+    },
+    "menu": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.651,
+          0.5882,
+          0.3098
+        ],
+        "hex": "#a6964f"
+      },
+      "$description": "Mara · Menu & pricing. Hue lives in the avatar, never the glow.",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--agent-menu",
+          "v261-expression": "color-mix(in oklab, var(--nomni-gold) 82%, var(--nomni-forest))"
+        }
+      }
+    },
+    "floor": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1529,
+          0.4157,
+          0.6314
+        ],
+        "hex": "#276aa1"
+      },
+      "$description": "Tessa · Floor. Hue lives in the avatar, never the glow.",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--agent-floor",
+          "v261-expression": "color-mix(in oklab, var(--nomni-blue) 60%, var(--nomni-forest))"
+        }
+      }
+    },
+    "workforce": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.4,
+          0.3765,
+          0.6588
+        ],
+        "hex": "#6660a8"
+      },
+      "$description": "Otto · Workforce. Hue lives in the avatar, never the glow.",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--agent-workforce",
+          "v261-expression": "color-mix(in oklab, var(--nomni-violet) 78%, var(--nomni-forest))"
+        }
+      }
+    },
+    "closer": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.6431,
+          0.4078,
+          0.2118
+        ],
+        "hex": "#a46836"
+      },
+      "$description": "Cassian · Reconciliation. Hue lives in the avatar, never the glow.",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--agent-closer",
+          "v261-expression": "color-mix(in oklab, var(--nomni-tangerine) 66%, var(--nomni-forest))"
+        }
+      }
+    },
+    "promotions": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.6275,
+          0.302,
+          0.3843
+        ],
+        "hex": "#a04d62"
+      },
+      "$description": "Phoebe · Promos. Hue lives in the avatar, never the glow.",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--agent-promotions",
+          "v261-expression": "color-mix(in oklab, var(--nomni-rose) 64%, var(--nomni-forest))"
+        }
+      }
+    },
+    "forecaster": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0902,
+          0.498,
+          0.4314
+        ],
+        "hex": "#177f6e"
+      },
+      "$description": "Faye · Forecasting. Hue lives in the avatar, never the glow.",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--agent-forecaster",
+          "v261-expression": "color-mix(in oklab, var(--nomni-teal) 60%, var(--nomni-forest))"
+        }
+      }
+    },
+    "reservations": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1529,
+          0.5098,
+          0.5922
+        ],
+        "hex": "#278297"
+      },
+      "$description": "Reza · Reservations. Hue lives in the avatar, never the glow.",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--agent-reservations",
+          "v261-expression": "color-mix(in oklab, var(--nomni-sky) 56%, var(--nomni-forest))"
+        }
+      }
+    },
+    "reliability": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1255,
+          0.4353,
+          0.4784
+        ],
+        "hex": "#206f7a"
+      },
+      "$description": "Pax · Reliability. Hue lives in the avatar, never the glow.",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--agent-reliability",
+          "v261-expression": "color-mix(in oklab, var(--nomni-sky) 42%, var(--nomni-forest))"
+        }
+      }
+    },
+    "console": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.102,
+          0.3373,
+          0.4353
+        ],
+        "hex": "#1a566f"
+      },
+      "$description": "Wren · Console & configuration. Hue lives in the avatar, never the glow.",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--agent-console",
+          "v261-expression": "color-mix(in oklab, var(--nomni-blue) 36%, var(--nomni-forest))"
+        }
+      }
+    }
+  },
+  "chart": {
+    "$type": "color",
+    "1": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0549,
+          0.2157,
+          0.1529
+        ],
+        "hex": "#0e3727"
+      },
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--chart-1"
+        }
+      }
+    },
+    "2": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.2471,
+          0.5412,
+          0.9843
+        ],
+        "hex": "#3f8afb"
+      },
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--chart-2"
+        }
+      }
+    },
+    "3": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8784,
+          0.4314,
+          0.1176
+        ],
+        "hex": "#e06e1e"
+      },
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--chart-3"
+        }
+      }
+    },
+    "4": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.498,
+          0.4157,
+          0.8157
+        ],
+        "hex": "#7f6ad0"
+      },
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--chart-4"
+        }
+      }
+    },
+    "5": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0706,
+          0.6078,
+          0.549
+        ],
+        "hex": "#129b8c"
+      },
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--chart-5"
+        }
+      }
+    },
+    "6": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9333,
+          0.2941,
+          0.5294
+        ],
+        "hex": "#ee4b87"
+      },
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--chart-6"
+        }
+      }
+    },
+    "bar": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1176,
+          0.6196,
+          0.3059
+        ],
+        "hex": "#1e9e4e"
+      },
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--chart-bar"
+        }
+      }
+    },
+    "emph": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0275,
+          0.4039,
+          0.0824
+        ],
+        "hex": "#076715"
+      },
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--chart-emph"
+        }
+      }
+    }
+  },
+  "radius": {
+    "$type": "dimension",
+    "xs": {
+      "$value": {
+        "value": 2,
+        "unit": "px"
+      },
+      "$description": "chips, ticks",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--radius-xs"
+        }
+      }
+    },
+    "sm": {
+      "$value": {
+        "value": 4,
+        "unit": "px"
+      },
+      "$description": "inputs, avatars",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--radius-sm"
+        }
+      }
+    },
+    "md": {
+      "$value": {
+        "value": 6,
+        "unit": "px"
+      },
+      "$description": "buttons, tables, tiles, rows",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--radius-md"
+        }
+      }
+    },
+    "lg": {
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      },
+      "$description": "cards, panels",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--radius-lg"
+        }
+      }
+    },
+    "xl": {
+      "$value": {
+        "value": 12,
+        "unit": "px"
+      },
+      "$description": "drawers, modals",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--radius-xl"
+        }
+      }
+    },
+    "pill": {
+      "$value": {
+        "value": 999,
+        "unit": "px"
+      },
+      "$description": "status verdicts only",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--radius-pill"
+        }
+      }
+    }
+  },
+  "space": {
+    "$type": "dimension",
+    "1": {
+      "$value": {
+        "value": 4,
+        "unit": "px"
+      },
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--space-1"
+        }
+      }
+    },
+    "2": {
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      },
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--space-2"
+        }
+      }
+    },
+    "3": {
+      "$value": {
+        "value": 12,
+        "unit": "px"
+      },
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--space-3"
+        }
+      }
+    },
+    "4": {
+      "$value": {
+        "value": 16,
+        "unit": "px"
+      },
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--space-4"
+        }
+      }
+    },
+    "5": {
+      "$value": {
+        "value": 24,
+        "unit": "px"
+      },
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--space-5"
+        }
+      }
+    },
+    "6": {
+      "$value": {
+        "value": 32,
+        "unit": "px"
+      },
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--space-6"
+        }
+      }
+    },
+    "8": {
+      "$value": {
+        "value": 48,
+        "unit": "px"
+      },
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--space-8"
+        }
+      }
+    },
+    "10": {
+      "$value": {
+        "value": 64,
+        "unit": "px"
+      },
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--space-10"
+        }
+      }
+    },
+    "12": {
+      "$value": {
+        "value": 96,
+        "unit": "px"
+      },
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--space-12"
+        }
+      }
+    }
+  },
+  "measure": {
+    "$type": "dimension",
+    "narrow": {
+      "$value": {
+        "value": 720,
+        "unit": "px"
+      },
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--measure-narrow"
+        }
+      }
+    },
+    "prose": {
+      "$value": {
+        "value": 880,
+        "unit": "px"
+      },
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--measure-prose"
+        }
+      }
+    },
+    "default": {
+      "$value": {
+        "value": 1080,
+        "unit": "px"
+      },
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--measure-default"
+        }
+      }
+    },
+    "wide": {
+      "$value": {
+        "value": 1280,
+        "unit": "px"
+      },
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--measure-wide"
+        }
+      }
+    }
+  },
+  "shadow": {
+    "$type": "shadow",
+    "sm": {
+      "$value": {
+        "color": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0549,
+            0.2157,
+            0.1529
+          ],
+          "hex": "#0e3727",
+          "alpha": 0.06
+        },
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 1,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 2,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--shadow-sm"
+        }
+      }
+    },
+    "md": {
+      "$value": {
+        "color": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0549,
+            0.2157,
+            0.1529
+          ],
+          "hex": "#0e3727",
+          "alpha": 0.08
+        },
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 4,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 16,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--shadow-md"
+        }
+      }
+    },
+    "lg": {
+      "$value": {
+        "color": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0549,
+            0.2157,
+            0.1529
+          ],
+          "hex": "#0e3727",
+          "alpha": 0.12
+        },
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 16,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 48,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--shadow-lg"
+        }
+      }
+    }
+  },
+  "duration": {
+    "$type": "duration",
+    "1": {
+      "$value": {
+        "value": 80,
+        "unit": "ms"
+      },
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--dur-1"
+        }
+      }
+    },
+    "2": {
+      "$value": {
+        "value": 140,
+        "unit": "ms"
+      },
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--dur-2"
+        }
+      }
+    },
+    "3": {
+      "$value": {
+        "value": 220,
+        "unit": "ms"
+      },
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--dur-3"
+        }
+      }
+    },
+    "4": {
+      "$value": {
+        "value": 360,
+        "unit": "ms"
+      },
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--dur-4"
+        }
+      }
+    }
+  },
+  "ease": {
+    "$type": "cubicBezier",
+    "standard": {
+      "$value": [
+        0.2,
+        0,
+        0,
+        1
+      ],
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--ease-standard"
+        }
+      }
+    },
+    "emphasized": {
+      "$value": [
+        0.3,
+        0,
+        0,
+        1
+      ],
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--ease-emphasized"
+        }
+      }
+    },
+    "exit": {
+      "$value": [
+        0.4,
+        0,
+        1,
+        1
+      ],
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--ease-exit"
+        }
+      }
+    }
+  },
+  "font": {
+    "family": {
+      "$type": "fontFamily",
+      "display": {
+        "$value": [
+          "Hanken Grotesk",
+          "system-ui",
+          "sans-serif"
+        ],
+        "$extensions": {
+          "ai.nomni": {
+            "source": "nomni-ds-2.6.1",
+            "css": "--font-display"
+          }
+        }
+      },
+      "body": {
+        "$value": [
+          "Hanken Grotesk",
+          "system-ui",
+          "sans-serif"
+        ],
+        "$extensions": {
+          "ai.nomni": {
+            "source": "nomni-ds-2.6.1",
+            "css": "--font-body"
+          }
+        }
+      },
+      "accent": {
+        "$value": [
+          "Fraunces",
+          "Times New Roman",
+          "serif"
+        ],
+        "$description": "A stat, a pull-quote, a single line. Never body.",
+        "$extensions": {
+          "ai.nomni": {
+            "source": "nomni-ds-2.6.1",
+            "css": "--font-accent"
+          }
+        }
+      },
+      "mono": {
+        "$value": [
+          "IBM Plex Mono",
+          "ui-monospace",
+          "Menlo",
+          "monospace"
+        ],
+        "$extensions": {
+          "ai.nomni": {
+            "source": "nomni-ds-2.6.1",
+            "css": "--font-mono"
+          }
+        }
+      }
+    },
+    "weight": {
+      "$type": "fontWeight",
+      "light": {
+        "$value": 300,
+        "$description": "Display only",
+        "$extensions": {
+          "ai.nomni": {
+            "source": "nomni-ds-2.6.1"
+          }
+        }
+      },
+      "regular": {
+        "$value": 400,
+        "$description": "Body",
+        "$extensions": {
+          "ai.nomni": {
+            "source": "nomni-ds-2.6.1"
+          }
+        }
+      },
+      "medium": {
+        "$value": 500,
+        "$description": "UI labels, nav",
+        "$extensions": {
+          "ai.nomni": {
+            "source": "nomni-ds-2.6.1"
+          }
+        }
+      },
+      "semibold": {
+        "$value": 600,
+        "$description": "Headings, emphasis",
+        "$extensions": {
+          "ai.nomni": {
+            "source": "nomni-ds-2.6.1"
+          }
+        }
+      },
+      "bold": {
+        "$value": 700,
+        "$description": "The one thing that leads",
+        "$extensions": {
+          "ai.nomni": {
+            "source": "nomni-ds-2.6.1"
+          }
+        }
+      }
+    },
+    "size": {
+      "$type": "dimension",
+      "h1": {
+        "$value": {
+          "value": 35,
+          "unit": "px"
+        },
+        "$extensions": {
+          "ai.nomni": {
+            "source": "nomni-ds-2.6.1",
+            "css": "--fs-h1"
+          }
+        }
+      },
+      "h2": {
+        "$value": {
+          "value": 24,
+          "unit": "px"
+        },
+        "$extensions": {
+          "ai.nomni": {
+            "source": "nomni-ds-2.6.1",
+            "css": "--fs-h2"
+          }
+        }
+      },
+      "h3": {
+        "$value": {
+          "value": 20,
+          "unit": "px"
+        },
+        "$extensions": {
+          "ai.nomni": {
+            "source": "nomni-ds-2.6.1",
+            "css": "--fs-h3"
+          }
+        }
+      },
+      "h4": {
+        "$value": {
+          "value": 18,
+          "unit": "px"
+        },
+        "$extensions": {
+          "ai.nomni": {
+            "source": "nomni-ds-2.6.1",
+            "css": "--fs-h4"
+          }
+        }
+      },
+      "h5": {
+        "$value": {
+          "value": 16,
+          "unit": "px"
+        },
+        "$extensions": {
+          "ai.nomni": {
+            "source": "nomni-ds-2.6.1",
+            "css": "--fs-h5"
+          }
+        }
+      },
+      "h6": {
+        "$value": {
+          "value": 14,
+          "unit": "px"
+        },
+        "$extensions": {
+          "ai.nomni": {
+            "source": "nomni-ds-2.6.1",
+            "css": "--fs-h6"
+          }
+        }
+      },
+      "body": {
+        "$value": {
+          "value": 18,
+          "unit": "px"
+        },
+        "$extensions": {
+          "ai.nomni": {
+            "source": "nomni-ds-2.6.1",
+            "css": "--fs-body"
+          }
+        }
+      },
+      "small": {
+        "$value": {
+          "value": 14,
+          "unit": "px"
+        },
+        "$extensions": {
+          "ai.nomni": {
+            "source": "nomni-ds-2.6.1",
+            "css": "--fs-small"
+          }
+        }
+      },
+      "caption": {
+        "$value": {
+          "value": 13,
+          "unit": "px"
+        },
+        "$extensions": {
+          "ai.nomni": {
+            "source": "nomni-ds-2.6.1",
+            "css": "--fs-caption"
+          }
+        }
+      },
+      "overline": {
+        "$value": {
+          "value": 12,
+          "unit": "px"
+        },
+        "$extensions": {
+          "ai.nomni": {
+            "source": "nomni-ds-2.6.1",
+            "css": "--fs-overline"
+          }
+        }
+      }
+    },
+    "display": {
+      "$type": "string",
+      "xl": {
+        "$value": "clamp(72px, 9vw, 160px)",
+        "$extensions": {
+          "ai.nomni": {
+            "source": "nomni-ds-2.6.1",
+            "css": "--fs-display-xl"
+          }
+        }
+      },
+      "l": {
+        "$value": "clamp(56px, 7vw, 120px)",
+        "$extensions": {
+          "ai.nomni": {
+            "source": "nomni-ds-2.6.1",
+            "css": "--fs-display-l"
+          }
+        }
+      },
+      "m": {
+        "$value": "clamp(40px, 5vw, 80px)",
+        "$extensions": {
+          "ai.nomni": {
+            "source": "nomni-ds-2.6.1",
+            "css": "--fs-display-m"
+          }
+        }
+      },
+      "s": {
+        "$value": "clamp(32px, 3.5vw, 50px)",
+        "$extensions": {
+          "ai.nomni": {
+            "source": "nomni-ds-2.6.1",
+            "css": "--fs-display-s"
+          }
+        }
+      }
+    },
+    "line-height": {
+      "$type": "number",
+      "tight": {
+        "$value": 1.0,
+        "$extensions": {
+          "ai.nomni": {
+            "source": "nomni-ds-2.6.1",
+            "css": "--lh-tight"
+          }
+        }
+      },
+      "snug": {
+        "$value": 1.15,
+        "$extensions": {
+          "ai.nomni": {
+            "source": "nomni-ds-2.6.1",
+            "css": "--lh-snug"
+          }
+        }
+      },
+      "normal": {
+        "$value": 1.2,
+        "$extensions": {
+          "ai.nomni": {
+            "source": "nomni-ds-2.6.1",
+            "css": "--lh-normal"
+          }
+        }
+      },
+      "prose": {
+        "$value": 1.45,
+        "$extensions": {
+          "ai.nomni": {
+            "source": "nomni-ds-2.6.1",
+            "css": "--lh-prose"
+          }
+        }
+      }
+    },
+    "tracking": {
+      "$type": "dimension",
+      "display": {
+        "$value": {
+          "value": -0.03,
+          "unit": "em"
+        },
+        "$extensions": {
+          "ai.nomni": {
+            "source": "nomni-ds-2.6.1",
+            "css": "--tracking-display"
+          }
+        }
+      },
+      "heading": {
+        "$value": {
+          "value": -0.02,
+          "unit": "em"
+        },
+        "$extensions": {
+          "ai.nomni": {
+            "source": "nomni-ds-2.6.1",
+            "css": "--tracking-heading"
+          }
+        }
+      },
+      "body": {
+        "$value": {
+          "value": -0.01,
+          "unit": "em"
+        },
+        "$extensions": {
+          "ai.nomni": {
+            "source": "nomni-ds-2.6.1",
+            "css": "--tracking-body"
+          }
+        }
+      }
+    }
+  },
+  "gradient": {
+    "$type": "gradient",
+    "hero": {
+      "$value": [
+        {
+          "color": {
+            "colorSpace": "srgb",
+            "components": [
+              0.0549,
+              0.2157,
+              0.1529
+            ],
+            "hex": "#0e3727"
+          },
+          "position": 0
+        },
+        {
+          "color": {
+            "colorSpace": "srgb",
+            "components": [
+              0.1647,
+              0.7843,
+              0.3922
+            ],
+            "hex": "#2ac864"
+          },
+          "position": 1
+        }
+      ],
+      "$description": "The one sanctioned gradient. 135deg. At most one per screen, for a close/summary moment. Never on chrome, KPIs or money tiles.",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--gradient-hero"
+        }
+      }
+    },
+    "ai": {
+      "$value": [
+        {
+          "color": {
+            "colorSpace": "srgb",
+            "components": [
+              0.1176,
+              0.6196,
+              0.3059
+            ],
+            "hex": "#1e9e4e"
+          },
+          "position": 0
+        },
+        {
+          "color": {
+            "colorSpace": "srgb",
+            "components": [
+              0.0549,
+              0.2157,
+              0.1529
+            ],
+            "hex": "#0e3727"
+          },
+          "position": 1
+        }
+      ],
+      "$description": "135deg. AI brand panels.",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--gradient-ai"
+        }
+      }
+    }
+  }
+}

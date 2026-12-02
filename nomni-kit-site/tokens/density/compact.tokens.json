@@ -1,0 +1,40 @@
+{
+  "$type": "dimension",
+  "control-h": {
+    "$value": {
+      "value": 32,
+      "unit": "px"
+    },
+    "$extensions": {
+      "ai.nomni": {
+        "source": "nomni-ds-2.6.1",
+        "css": "--control-h"
+      }
+    }
+  },
+  "row-h": {
+    "$value": {
+      "value": 40,
+      "unit": "px"
+    },
+    "$extensions": {
+      "ai.nomni": {
+        "source": "nomni-ds-2.6.1",
+        "css": "--row-h"
+      }
+    }
+  },
+  "pad-control-y": {
+    "$value": {
+      "value": 7,
+      "unit": "px"
+    },
+    "$extensions": {
+      "ai.nomni": {
+        "source": "nomni-ds-2.6.1",
+        "css": "--pad-control-y"
+      }
+    }
+  },
+  "$description": "v2.6.1: comfortable is the default; POS and dense manager tables opt into compact."
+}

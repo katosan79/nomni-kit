@@ -1,0 +1,204 @@
+{
+  "$description": "Guest expression with Nomni's own skin, used until a merchant theme is applied. Merchant overrides: action.primary.*, text.accent, surface.page, border.focus (see theming contract).",
+  "color": {
+    "$type": "color",
+    "surface": {
+      "page": {
+        "$value": "{neutral.cream}",
+        "$description": "Kiosk attract and Nomni-owned guest moments."
+      },
+      "default": {
+        "$value": "{neutral.porcelain}"
+      },
+      "soft": {
+        "$value": "{neutral.cream}"
+      },
+      "raised": {
+        "$value": "{neutral.porcelain}"
+      },
+      "tint": {
+        "$value": "{neutral.mint}"
+      },
+      "warm": {
+        "$value": "{neutral.cream}"
+      },
+      "deep": {
+        "$value": "{green.seaweed}"
+      }
+    },
+    "text": {
+      "default": {
+        "$value": "{green.seaweed}"
+      },
+      "soft": {
+        "$value": "{alpha.seaweed-80}"
+      },
+      "muted": {
+        "$value": "{alpha.seaweed-68}"
+      },
+      "neutral": {
+        "$value": "{neutral.slate}",
+        "$description": "Neutral secondary for data-dense admin tables."
+      },
+      "placeholder": {
+        "$value": "{neutral.grey}",
+        "$description": "Placeholder and disabled only; exempt from 4.5:1."
+      },
+      "inverse": {
+        "$value": "{neutral.porcelain}",
+        "$description": "Opposite of text.default (e.g. tooltips)."
+      },
+      "on-deep": {
+        "$value": "{neutral.porcelain}",
+        "$description": "Text on surface.deep in every mode."
+      },
+      "accent": {
+        "$value": "{green.fern-deep}"
+      },
+      "link": {
+        "$value": "{green.spinach}"
+      }
+    },
+    "border": {
+      "default": {
+        "$value": "{alpha.seaweed-14}"
+      },
+      "strong": {
+        "$value": "{alpha.seaweed-24}"
+      },
+      "focus": {
+        "$value": "{green.fern-deep}"
+      }
+    },
+    "action": {
+      "primary": {
+        "bg": {
+          "$value": "{green.spring}",
+          "$description": "Default guest CTA = site pill: Nomni Green fill + Forest label. Replaced by the merchant colour."
+        },
+        "bg-hover": {
+          "$value": "{green.spring-hover}"
+        },
+        "fg": {
+          "$value": "{green.seaweed}"
+        }
+      },
+      "spotlight": {
+        "bg": {
+          "$value": "{green.spring}",
+          "$description": "Call to act on an agent proposal; also the site's Green CTA."
+        },
+        "bg-hover": {
+          "$value": "{green.spring-hover}"
+        },
+        "fg": {
+          "$value": "{green.seaweed}"
+        }
+      },
+      "secondary": {
+        "fg": {
+          "$value": "{green.seaweed}"
+        },
+        "border": {
+          "$value": "{alpha.seaweed-24}"
+        },
+        "bg-hover": {
+          "$value": "{alpha.seaweed-08}"
+        }
+      },
+      "danger": {
+        "bg": {
+          "$value": "{danger.base}"
+        },
+        "bg-hover": {
+          "$value": "{danger.hover}"
+        },
+        "fg": {
+          "$value": "{neutral.porcelain}"
+        }
+      }
+    },
+    "status": {
+      "ok": {
+        "bg": {
+          "$value": "{neutral.mint}"
+        },
+        "fg": {
+          "$value": "{green.spinach}"
+        },
+        "signal": {
+          "$value": "{green.spring}"
+        }
+      },
+      "warn": {
+        "bg": {
+          "$value": "{tint.yellow}"
+        },
+        "fg": {
+          "$value": "{deep.yellow}"
+        },
+        "signal": {
+          "$value": "{suite.sun}"
+        }
+      },
+      "risk": {
+        "bg": {
+          "$value": "{tint.pink}"
+        },
+        "fg": {
+          "$value": "{deep.pink}"
+        },
+        "signal": {
+          "$value": "{suite.rose}"
+        }
+      },
+      "info": {
+        "bg": {
+          "$value": "{tint.sky}"
+        },
+        "fg": {
+          "$value": "{deep.sky}"
+        },
+        "signal": {
+          "$value": "{suite.sky}"
+        }
+      },
+      "danger": {
+        "bg": {
+          "$value": "{tint.red}"
+        },
+        "fg": {
+          "$value": "{deep.red}"
+        },
+        "signal": {
+          "$value": "{danger.base}"
+        }
+      }
+    },
+    "agent": {
+      "stepped-back": {
+        "bg": {
+          "$value": "{tint.violet}"
+        },
+        "fg": {
+          "$value": "{deep.violet}"
+        }
+      }
+    },
+    "chrome": {
+      "bg": {
+        "$value": "{neutral.charcoal}",
+        "$description": "Nav shell. Does not flip with body mode."
+      },
+      "fg": {
+        "$value": "{neutral.cream}"
+      },
+      "fg-soft": {
+        "$value": "{alpha.cream-66}"
+      },
+      "active": {
+        "$value": "{alpha.cream-12}"
+      }
+    }
+  }
+}

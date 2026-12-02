@@ -1,0 +1,200 @@
+{
+  "$description": "Operator high contrast (glare, accessibility setting).",
+  "color": {
+    "$type": "color",
+    "surface": {
+      "page": {
+        "$value": "{neutral.porcelain}"
+      },
+      "default": {
+        "$value": "{neutral.porcelain}"
+      },
+      "soft": {
+        "$value": "{neutral.app-cream}"
+      },
+      "raised": {
+        "$value": "{neutral.porcelain}"
+      },
+      "tint": {
+        "$value": "{neutral.mint}"
+      },
+      "warm": {
+        "$value": "{neutral.cream}"
+      },
+      "deep": {
+        "$value": "{green.seaweed}"
+      }
+    },
+    "text": {
+      "default": {
+        "$value": "{green.seaweed}"
+      },
+      "soft": {
+        "$value": "{green.seaweed}"
+      },
+      "muted": {
+        "$value": "{green.seaweed}"
+      },
+      "neutral": {
+        "$value": "{neutral.ink}"
+      },
+      "placeholder": {
+        "$value": "{neutral.grey}",
+        "$description": "Placeholder and disabled only; exempt from 4.5:1."
+      },
+      "inverse": {
+        "$value": "{neutral.porcelain}",
+        "$description": "Opposite of text.default (e.g. tooltips)."
+      },
+      "on-deep": {
+        "$value": "{neutral.porcelain}",
+        "$description": "Text on surface.deep in every mode."
+      },
+      "accent": {
+        "$value": "{green.spinach}"
+      },
+      "link": {
+        "$value": "{green.spinach}"
+      }
+    },
+    "border": {
+      "default": {
+        "$value": "{green.seaweed}"
+      },
+      "strong": {
+        "$value": "{green.seaweed}"
+      },
+      "focus": {
+        "$value": "{neutral.ink}"
+      }
+    },
+    "action": {
+      "primary": {
+        "bg": {
+          "$value": "{green.spinach}"
+        },
+        "bg-hover": {
+          "$value": "{green.seaweed}"
+        },
+        "fg": {
+          "$value": "{neutral.porcelain}"
+        }
+      },
+      "spotlight": {
+        "bg": {
+          "$value": "{green.spring}",
+          "$description": "Call to act on an agent proposal; also the site's Green CTA."
+        },
+        "bg-hover": {
+          "$value": "{green.spring-hover}"
+        },
+        "fg": {
+          "$value": "{green.seaweed}"
+        }
+      },
+      "secondary": {
+        "fg": {
+          "$value": "{green.seaweed}"
+        },
+        "border": {
+          "$value": "{green.seaweed}"
+        },
+        "bg-hover": {
+          "$value": "{alpha.seaweed-08}"
+        }
+      },
+      "danger": {
+        "bg": {
+          "$value": "{danger.base}"
+        },
+        "bg-hover": {
+          "$value": "{danger.hover}"
+        },
+        "fg": {
+          "$value": "{neutral.porcelain}"
+        }
+      }
+    },
+    "status": {
+      "ok": {
+        "bg": {
+          "$value": "{neutral.mint}"
+        },
+        "fg": {
+          "$value": "{green.spinach}"
+        },
+        "signal": {
+          "$value": "{green.spring}"
+        }
+      },
+      "warn": {
+        "bg": {
+          "$value": "{tint.yellow}"
+        },
+        "fg": {
+          "$value": "{deep.yellow}"
+        },
+        "signal": {
+          "$value": "{suite.sun}"
+        }
+      },
+      "risk": {
+        "bg": {
+          "$value": "{tint.pink}"
+        },
+        "fg": {
+          "$value": "{deep.pink}"
+        },
+        "signal": {
+          "$value": "{suite.rose}"
+        }
+      },
+      "info": {
+        "bg": {
+          "$value": "{tint.sky}"
+        },
+        "fg": {
+          "$value": "{deep.sky}"
+        },
+        "signal": {
+          "$value": "{suite.sky}"
+        }
+      },
+      "danger": {
+        "bg": {
+          "$value": "{tint.red}"
+        },
+        "fg": {
+          "$value": "{deep.red}"
+        },
+        "signal": {
+          "$value": "{danger.base}"
+        }
+      }
+    },
+    "agent": {
+      "stepped-back": {
+        "bg": {
+          "$value": "{tint.violet}"
+        },
+        "fg": {
+          "$value": "{deep.violet}"
+        }
+      }
+    },
+    "chrome": {
+      "bg": {
+        "$value": "{neutral.ink}"
+      },
+      "fg": {
+        "$value": "{neutral.porcelain}"
+      },
+      "fg-soft": {
+        "$value": "{neutral.porcelain}"
+      },
+      "active": {
+        "$value": "{alpha.cream-12}"
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "$description": "Density: kiosk. Public self-order kiosk.",
+  "density": {
+    "$type": "dimension",
+    "control-h": {
+      "$value": "{size.control.kiosk}"
+    },
+    "row-h": {
+      "$value": "{size.row.kiosk}"
+    },
+    "target-min": {
+      "$value": "{size.target.kiosk}"
+    }
+  }
+}

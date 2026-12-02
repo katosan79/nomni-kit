@@ -1,0 +1,15 @@
+{
+  "$description": "Density: touch. POS, handheld (trained staff).",
+  "density": {
+    "$type": "dimension",
+    "control-h": {
+      "$value": "{size.control.touch}"
+    },
+    "row-h": {
+      "$value": "{size.row.touch}"
+    },
+    "target-min": {
+      "$value": "{size.target.touch}"
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "$description": "v2.6.1 Platforms & devices matrix: minimum target and base text per surface.",
+  "target": {
+    "$type": "dimension",
+    "pointer": {
+      "$value": {
+        "value": 24,
+        "unit": "px"
+      },
+      "$description": "Manager web, pointer + keyboard",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--target-pointer"
+        }
+      }
+    },
+    "touch-guest": {
+      "$value": {
+        "value": 44,
+        "unit": "px"
+      },
+      "$description": "Web mobile (QR ordering)",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--target-touch-guest"
+        }
+      }
+    },
+    "touch-trained": {
+      "$value": {
+        "value": 48,
+        "unit": "px"
+      },
+      "$description": "POS, handheld, floor tablet",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--target-touch-trained"
+        }
+      }
+    },
+    "touch-public": {
+      "$value": {
+        "value": 64,
+        "unit": "px"
+      },
+      "$description": "Self-order kiosk, first-time users",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--target-touch-public"
+        }
+      }
+    }
+  },
+  "base-text": {
+    "$type": "dimension",
+    "web-mobile": {
+      "$value": {
+        "value": 15,
+        "unit": "px"
+      },
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--base-web-mobile"
+        }
+      }
+    },
+    "pos": {
+      "$value": {
+        "value": 15,
+        "unit": "px"
+      },
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--base-pos"
+        }
+      }
+    },
+    "handheld": {
+      "$value": {
+        "value": 15,
+        "unit": "px"
+      },
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--base-handheld"
+        }
+      }
+    },
+    "manager": {
+      "$value": {
+        "value": 14,
+        "unit": "px"
+      },
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--base-manager"
+        }
+      }
+    },
+    "kiosk": {
+      "$value": {
+        "value": 20,
+        "unit": "px"
+      },
+      "$description": "minimum",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--base-kiosk"
+        }
+      }
+    },
+    "kds": {
+      "$value": {
+        "value": 22,
+        "unit": "px"
+      },
+      "$description": "minimum, glance-only",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "nomni-ds-2.6.1",
+          "css": "--base-kds"
+        }
+      }
+    }
+  }
+}

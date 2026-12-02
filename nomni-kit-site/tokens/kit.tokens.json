@@ -1,0 +1,228 @@
+{
+  "$description": "Kit additions on top of v2.6.1. Each is a suggestion back to the design system team until adopted.",
+  "venue": {
+    "$description": "Merchant theming for guest screens. Venue supplies colour, typeface and three style settings; Kit derives the rest and enforces 4.5:1.",
+    "color": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1765,
+          0.2941,
+          0.8471
+        ],
+        "hex": "#2d4bd8"
+      },
+      "$type": "color",
+      "$description": "Venue brand colour (example: Tilly's).",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "kit",
+          "css": "--venue-color",
+          "status": "kit-proposed"
+        }
+      }
+    },
+    "label": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "hex": "#ffffff"
+      },
+      "$type": "color",
+      "$description": "Derived: white or ink, whichever clears 4.5:1 on --venue-color; else the colour is darkened until it does.",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "kit",
+          "css": "--venue-label",
+          "status": "kit-proposed"
+        }
+      }
+    },
+    "accent-text": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1765,
+          0.2941,
+          0.8471
+        ],
+        "hex": "#2d4bd8"
+      },
+      "$type": "color",
+      "$description": "Derived: --venue-color darkened until 4.5:1 on white.",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "kit",
+          "css": "--venue-accent-text",
+          "status": "kit-proposed"
+        }
+      }
+    },
+    "radius": {
+      "$type": "dimension",
+      "sharp": {
+        "$value": {
+          "value": 2,
+          "unit": "px"
+        },
+        "$extensions": {
+          "ai.nomni": {
+            "source": "kit",
+            "css": "--venue-radius-sharp",
+            "status": "kit-proposed"
+          }
+        }
+      },
+      "soft": {
+        "$value": {
+          "value": 8,
+          "unit": "px"
+        },
+        "$extensions": {
+          "ai.nomni": {
+            "source": "kit",
+            "css": "--venue-radius-soft",
+            "status": "kit-proposed"
+          }
+        }
+      },
+      "round": {
+        "$value": {
+          "value": 24,
+          "unit": "px"
+        },
+        "$extensions": {
+          "ai.nomni": {
+            "source": "kit",
+            "css": "--venue-radius-round",
+            "status": "kit-proposed"
+          }
+        }
+      }
+    }
+  },
+  "gradient": {
+    "$type": "gradient",
+    "$description": "Conflicts with v2.6.1 'no gradients on chrome'. Proposed for discussion; never behind numbers, keys or tables.",
+    "mint": {
+      "$value": [
+        {
+          "color": {
+            "colorSpace": "srgb",
+            "components": [
+              0.8118,
+              0.9608,
+              0.8745
+            ],
+            "hex": "#cff5df"
+          },
+          "position": 0
+        },
+        {
+          "color": {
+            "colorSpace": "srgb",
+            "components": [
+              0.8824,
+              0.9255,
+              0.9804
+            ],
+            "hex": "#e1ecfa"
+          },
+          "position": 1
+        }
+      ],
+      "$description": "Soft mint wash for calm moments: greetings, agent work, empty states.",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "kit",
+          "css": "--kit-gradient-mint",
+          "status": "kit-proposed"
+        }
+      }
+    },
+    "deep": {
+      "$value": [
+        {
+          "color": {
+            "colorSpace": "srgb",
+            "components": [
+              0.0549,
+              0.2157,
+              0.1529
+            ],
+            "hex": "#0e3727"
+          },
+          "position": 0
+        },
+        {
+          "color": {
+            "colorSpace": "srgb",
+            "components": [
+              0.0275,
+              0.1216,
+              0.0902
+            ],
+            "hex": "#071f17"
+          },
+          "position": 1
+        }
+      ],
+      "$description": "Deep forest for operator chrome (POS rail, manager top bar), with a soft teal glow.",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "kit",
+          "css": "--kit-gradient-deep",
+          "status": "kit-proposed"
+        }
+      }
+    }
+  },
+  "btn": {
+    "$type": "color",
+    "primary-bg-text-safe": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0549,
+          0.498,
+          0.2039
+        ],
+        "hex": "#0e7f34"
+      },
+      "$description": "Fern Deep. White label 5.1:1 at any size; suggested replacement for --btn-primary-bg (3.6:1).",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "kit",
+          "css": "--kit-btn-primary-bg",
+          "status": "kit-proposed"
+        }
+      }
+    }
+  },
+  "agent": {
+    "$type": "color",
+    "menu-initials": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0667,
+          0.0667,
+          0.0667
+        ],
+        "hex": "#111111"
+      },
+      "$description": "Ink initials on --agent-menu (6.4:1); white is 2.96:1.",
+      "$extensions": {
+        "ai.nomni": {
+          "source": "kit",
+          "css": "--kit-agent-menu-fg",
+          "status": "kit-proposed"
+        }
+      }
+    }
+  }
+}

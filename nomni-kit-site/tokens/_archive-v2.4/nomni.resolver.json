@@ -1,0 +1,78 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/resolver.json",
+  "name": "Nomni Kit tokens",
+  "version": "2025.10",
+  "description": "Primitives, then one mode and one density. Defaults: operator-light, comfortable.",
+  "sets": {
+    "primitives": {
+      "sources": [
+        {
+          "$ref": "primitives.tokens.json"
+        }
+      ]
+    }
+  },
+  "modifiers": {
+    "mode": {
+      "contexts": {
+        "operator-light": [
+          {
+            "$ref": "modes/operator-light.tokens.json"
+          }
+        ],
+        "operator-dark": [
+          {
+            "$ref": "modes/operator-dark.tokens.json"
+          }
+        ],
+        "guest-default": [
+          {
+            "$ref": "modes/guest-default.tokens.json"
+          }
+        ],
+        "high-contrast": [
+          {
+            "$ref": "modes/high-contrast.tokens.json"
+          }
+        ]
+      },
+      "default": "operator-light"
+    },
+    "density": {
+      "contexts": {
+        "compact": [
+          {
+            "$ref": "density/compact.tokens.json"
+          }
+        ],
+        "comfortable": [
+          {
+            "$ref": "density/comfortable.tokens.json"
+          }
+        ],
+        "touch": [
+          {
+            "$ref": "density/touch.tokens.json"
+          }
+        ],
+        "kiosk": [
+          {
+            "$ref": "density/kiosk.tokens.json"
+          }
+        ]
+      },
+      "default": "comfortable"
+    }
+  },
+  "resolutionOrder": [
+    {
+      "$ref": "#/sets/primitives"
+    },
+    {
+      "$ref": "#/modifiers/mode"
+    },
+    {
+      "$ref": "#/modifiers/density"
+    }
+  ]
+}
