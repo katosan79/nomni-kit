@@ -1311,6 +1311,23 @@ header.hero.hero2 h1 em{background:none!important;-webkit-background-clip:border
 .meet figcaption{position:absolute;left:12px;bottom:10px;background:rgba(255,255,255,.92);color:#0F1638;font-size:12.5px;font-weight:600;padding:5px 10px;border-radius:999px}
 @media(max-width:900px){.meet{grid-template-columns:1fr 1fr}.meet .mid{grid-column:1/-1}.meet .m1{grid-column:1/-1}}
 .ftitle{display:flex;align-items:center;gap:14px}.fbadge{width:52px;height:52px;flex:none}
+
+/* ===== How we organise ===== */
+.org{display:flex;flex-direction:column;gap:12px;margin-top:28px}
+.olane{display:grid;grid-template-columns:200px minmax(0,1fr);gap:12px;border-radius:22px;background:rgba(255,255,255,.7);padding:12px;box-shadow:inset 4px 0 0 var(--lc),inset 0 0 0 1px var(--line);color-scheme:light}
+@media(max-width:860px){.olane{grid-template-columns:1fr}}
+.olh{padding:8px 10px;display:flex;flex-direction:column;justify-content:center;gap:4px}
+.olh b{font-size:19px;color:#0E3727;letter-spacing:-.02em}.olh span{font-size:13.5px;color:#3E4944}
+.ots{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
+.otm{background:#fff;border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:5px;box-shadow:0 1px 2px rgba(14,55,39,.06),0 0 0 1px #ECE7DE;color:#0E3727}
+.otm b{font-size:15.5px}.otm span{font-size:13.5px;color:#3E4944;line-height:1.4}
+.otm small{font-size:12.5px;color:#55605A;margin-top:auto}
+.otm em{align-self:flex-start;font-style:normal;font-size:12px;font-weight:700;color:#076715;background:#E2FFE6;border-radius:999px;padding:3px 9px}
+.oen{background:rgba(255,255,255,.45)}
+.jown{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
+@media(max-width:760px){.jown{grid-template-columns:1fr}}
+.jown div{border-radius:16px;background:rgba(255,255,255,.86);border:1px solid var(--line);padding:14px 16px;color:#0E3727;color-scheme:light}
+.jown b{display:block;margin-bottom:4px}.jown span{font-size:14px;color:#3E4944;line-height:1.5}
 /* small venue phones (Same screen, three venues) */
 .vn{background:var(--vbg);color:var(--vink)}
 .vn .pic{height:420px;flex:none;position:relative;overflow:hidden}.vn .pic img{width:100%;height:100%;object-fit:cover;transform:scale(1.12)}
@@ -2754,6 +2771,42 @@ If something isn't in the design system, ask before inventing it.</pre>
     <p class="lead">Every surface in Kit is written up the same way, and a new surface gets the same five parts before anyone writes code. Use the Surfaces tab as the worked examples.</p>
     <div class="tpl"><div><em>01</em><b>Mode and person</b><span>Floor, office or guest. One named person, their device, their time, their sizes.</span></div><div><em>02</em><b>What it pulls together</b><span>Which products and agents feed it, and where its decisions go.</span></div><div><em>03</em><b>Three moments</b><span>The moments that make or break it, in the order they happen.</span></div><div><em>04</em><b>Real-size screens</b><span>Built at device size to v2.6.1, with notes on what each part does.</span></div><div><em>05</em><b>Its own rules</b><span>Six rules that settle arguments for this surface only.</span></div></div>
     <a class="go" href="#surfaces" data-go="pos">See a worked example: POS</a>
+  </div></div>
+    <div class="band" id="teams"><div class="wrap">
+    <span class="k">How we organise</span>
+    <h2>Teams built around people, on one shared platform.</h2>
+    <p class="lead">In an ideal world, every product team owns one person's job end to end, the way each Surfaces section starts with one person in one moment. Underneath, a platform does the shared work once, and three small teams make everyone else faster.</p>
+    <div class="org"><div class="olane" style="--lc:#E0662B"><div class="olh"><b>Guests</b><span>Win them, serve them, bring them back</span></div><div class="ots"><div class="otm"><b>Ordering</b><span>Order &amp; Kiosk: QR, online, kiosk, pickup, delivery</span><small>Priya, Ji-woo</small></div><div class="otm"><b>Loyalty &amp; App</b><span>Magic App, credits, rewards, one guest profile</span><small>Priya</small></div><div class="otm"><b>Growth</b><span>Guests (audiences, offers, results) and Voice</span><small>Ava, Linh</small><em>Phoebe · Reza</em></div></div></div><div class="olane" style="--lc:#0E7F34"><div class="olh"><b>Floor</b><span>Run the shift</span></div><div class="ots"><div class="otm"><b>Front of house</b><span>POS, Serve, tap to pay at the table</span><small>Sam, Leo</small><em>Tessa</em></div><div class="otm"><b>Kitchen</b><span>Kitchen screens, prep, sold out</span><small>Mateo</small></div><div class="otm"><b>Shift</b><span>Service, the floor manager's tablet</span><small>Jess</small></div></div></div><div class="olane" style="--lc:#1F36A8"><div class="olh"><b>Office</b><span>Run the business</span></div><div class="ots"><div class="otm"><b>Owner &amp; Ops</b><span>Today &amp; Console, multi-venue setup</span><small>Marco, Dani</small><em>Mara · Wren</em></div><div class="otm"><b>Supply chain</b><span>Procure, and Supply for central kitchens</span><small>Bec, Raf</small><em>Cyrus</em></div><div class="otm"><b>Money</b><span>Pay: POS in sync with providers, disputes, fees, Xero</span><small>Helen</small><em>Sloan · Cassian</em></div><div class="otm"><b>People</b><span>Team: rosters, award rates, timesheets, pay runs</span><small>Linh, Minh</small><em>Otto</em></div></div></div><div class="olane" style="--lc:#353535"><div class="olh"><b>Platform</b><span>Serve the teams above</span></div><div class="ots"><div class="otm"><b>Commerce core</b><span>The shared foundation: menu, orders, guests, stock, money</span><small>Every team</small></div><div class="otm"><b>Intelligence</b><span>Agent framework, forecasting, limits, audit log</span><small>Every agent</small><em>Faye</em></div><div class="otm"><b>Connections</b><span>Payment providers, accounting, delivery apps, suppliers; offline and reliability</span><small>Every team</small><em>Pax</em></div></div></div>
+      <div class="olane oen" style="--lc:#7A6A3A"><div class="olh"><b>Enabling</b><span>Make every team faster</span></div><div class="ots"><div class="otm"><b>Kit &amp; design system</b><span>Patterns, venue theming, the rules file, craft</span><small>All teams</small></div><div class="otm"><b>Data &amp; insight</b><span>The numbers behind Today, offer results, team metrics</span><small>All teams</small></div><div class="otm"><b>Field research</b><span>Time behind the counter, on the pass and in back offices</span><small>All teams</small></div></div></div>
+    </div>
+    <p class="small" style="margin-top:12px;color:var(--tx2)">Each team: a product manager, a designer, engineers, and someone who has worked in hospitality. Names in small text are the people from the Kit each team designs for; green tags are the agents it owns.</p>
+  </div></div>
+  <div class="band soft"><div class="wrap">
+    <span class="k">Why it's shaped this way</span>
+    <h2>One person, one team.</h2>
+    <div class="notes">
+      <div><b>Teams map to people, not features</b>Front of house is Sam and Leo, Kitchen is Mateo, Shift is Jess, Money is Helen. A team can always ask: does this help our person, in their moment?</div>
+      <div><b>Ordering and Loyalty are separate</b>A one-off guest at a QR code and a regular in the app want different things. Both read from one guest profile in Commerce core.</div>
+      <div><b>Shift gets its own team</b>Service pulls together everything the floor manager needs, and is easy to neglect when it's bolted onto the POS.</div>
+      <div><b>Money and People are separate</b>Payments and payroll are both specialist, with different risks and different experts.</div>
+      <div><b>Growth sits with guests</b>Ava works at a desk, but Guests exists to bring people through the door, so it lives next to Ordering and the app.</div>
+      <div><b>Platform is three teams</b>The data, the agents and the outside connections fail in different ways and need different skills.</div>
+    </div>
+  </div></div>
+  <div class="band"><div class="wrap">
+    <span class="k">What holds it together</span>
+    <h2>Journeys cross teams. Someone owns each one.</h2>
+    <p class="lead">The four threads in the Big picture each cross three or more teams. Each has one senior owner who reviews the whole journey every quarter, whoever owns the screens.</p>
+    <div class="jown">
+      <div><b>Follow an order</b><span>Ordering → Commerce core → Kitchen → Front of house → Money → Loyalty</span></div>
+      <div><b>Follow a delivery</b><span>Intelligence → Supply chain → Connections → Shift → Kitchen → Owner &amp; Ops</span></div>
+      <div><b>Follow a guest back in</b><span>Growth → Intelligence → Loyalty &amp; App → Front of house → Data &amp; insight</span></div>
+      <div><b>Follow a dollar</b><span>Front of house → Connections → Money → Owner &amp; Ops</span></div>
+    </div>
+    <div class="g2" style="margin-top:24px">
+      <ul style="margin:0;padding-left:20px;color:var(--tx2)"><li style="margin:8px 0"><b style="color:var(--tx)">One home per agent.</b> The team that owns an agent owns its behaviour, its limits and its mistakes.</li><li style="margin:8px 0"><b style="color:var(--tx)">Kit is the contract between teams.</b> A shared pattern is built once by its owner and reused, never rebuilt.</li></ul>
+      <ul style="margin:0;padding-left:20px;color:var(--tx2)"><li style="margin:8px 0"><b style="color:var(--tx)">Platform serves, it doesn't set direction.</b> Its roadmap comes from what the teams above need.</li><li style="margin:8px 0"><b style="color:var(--tx)">The cost.</b> About 13 teams of 5–8 people plus enabling teams: roughly 90–120 people. Without journey owners, one guest visit ends up spread across five roadmaps.</li></ul>
+    </div>
   </div></div>
   <div class="band warm"><div class="wrap">
     <div class="g2" style="align-items:start">
